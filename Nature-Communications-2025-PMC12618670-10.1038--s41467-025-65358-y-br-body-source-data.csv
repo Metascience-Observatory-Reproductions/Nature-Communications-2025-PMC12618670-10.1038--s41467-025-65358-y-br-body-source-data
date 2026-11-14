@@ -1,0 +1,1715 @@
+sheet,sheet_row,column,value
+Figure 3a,2,PCC ctrA transcript Exponential Phase,0.1734131210938185
+Figure 3a,2,PCC ctrA transcript Stationary Phase,0.7087793964990362
+Figure 3a,2,Two-tailed Welch's t-test (p-values),8.58473079088971e-39
+Figure 3a,3,PCC ctrA transcript Exponential Phase,0.2130579026866125
+Figure 3a,3,PCC ctrA transcript Stationary Phase,0.8232427009481152
+Figure 3a,4,PCC ctrA transcript Exponential Phase,0.2900938491293685
+Figure 3a,4,PCC ctrA transcript Stationary Phase,0.8322102184434073
+Figure 3a,5,PCC ctrA transcript Exponential Phase,0.1528892227775066
+Figure 3a,5,PCC ctrA transcript Stationary Phase,0.7793282167821093
+Figure 3a,6,PCC ctrA transcript Exponential Phase,0.1329409691277046
+Figure 3a,6,PCC ctrA transcript Stationary Phase,0.8530872766988752
+Figure 3a,7,PCC ctrA transcript Exponential Phase,0.1540242415758495
+Figure 3a,7,PCC ctrA transcript Stationary Phase,0.9181406979743633
+Figure 3a,8,PCC ctrA transcript Exponential Phase,0.2514314523991455
+Figure 3a,8,PCC ctrA transcript Stationary Phase,0.8186608166671563
+Figure 3a,9,PCC ctrA transcript Exponential Phase,0.2111085021045545
+Figure 3a,9,PCC ctrA transcript Stationary Phase,0.8917351770265552
+Figure 3a,10,PCC ctrA transcript Exponential Phase,0.1520994685495516
+Figure 3a,10,PCC ctrA transcript Stationary Phase,0.9012828524552983
+Figure 3a,11,PCC ctrA transcript Exponential Phase,0.2237910722138106
+Figure 3a,11,PCC ctrA transcript Stationary Phase,0.8630799538775923
+Figure 3a,12,PCC ctrA transcript Exponential Phase,0.1951846200538105
+Figure 3a,12,PCC ctrA transcript Stationary Phase,0.6508529772961552
+Figure 3a,13,PCC ctrA transcript Exponential Phase,0.2550910552725176
+Figure 3a,13,PCC ctrA transcript Stationary Phase,0.8685955058251922
+Figure 3a,14,PCC ctrA transcript Exponential Phase,0.1402570655726735
+Figure 3a,14,PCC ctrA transcript Stationary Phase,0.8785771695714722
+Figure 3a,15,PCC ctrA transcript Exponential Phase,0.1659905039388256
+Figure 3a,15,PCC ctrA transcript Stationary Phase,0.3875754467367653
+Figure 3a,16,PCC ctrA transcript Exponential Phase,0.1615608633474915
+Figure 3a,16,PCC ctrA transcript Stationary Phase,0.8495114394987933
+Figure 3a,17,PCC ctrA transcript Exponential Phase,0.08791864276351473
+Figure 3a,17,PCC ctrA transcript Stationary Phase,0.9063455927547103
+Figure 3a,18,PCC ctrA transcript Exponential Phase,0.2088656500123126
+Figure 3a,18,PCC ctrA transcript Stationary Phase,0.8676521720690862
+Figure 3a,19,PCC ctrA transcript Exponential Phase,0.2064554871903606
+Figure 3a,19,PCC ctrA transcript Stationary Phase,0.7371663881101822
+Figure 3a,20,PCC ctrA transcript Exponential Phase,0.1888635475793445
+Figure 3a,20,PCC ctrA transcript Stationary Phase,0.98764513453
+Figure 3a,21,PCC ctrA transcript Exponential Phase,0.1723879345754276
+Figure 3a,21,PCC ctrA transcript Stationary Phase,0.9581715875417492
+Figure 3a,22,PCC ctrA transcript Exponential Phase,0.1414961061227625
+Figure 3a,22,PCC ctrA transcript Stationary Phase,0.9811721045965504
+Figure 3a,23,PCC ctrA transcript Exponential Phase,0.1204625127527942
+Figure 3a,23,PCC ctrA transcript Stationary Phase,0.769187572423368
+Figure 3a,24,PCC ctrA transcript Exponential Phase,0.1632162777703946
+Figure 3a,24,PCC ctrA transcript Stationary Phase,0.7506035475138508
+Figure 3a,25,PCC ctrA transcript Exponential Phase,0.1674539145412671
+Figure 3a,25,PCC ctrA transcript Stationary Phase,0.8020932625947133
+Figure 3a,26,PCC ctrA transcript Exponential Phase,0.08109084471635065
+Figure 3a,26,PCC ctrA transcript Stationary Phase,0.928608029867702
+Figure 3a,27,PCC ctrA transcript Exponential Phase,0.1655807138721235
+Figure 3a,27,PCC ctrA transcript Stationary Phase,0.7247913042142597
+Figure 3a,28,PCC ctrA transcript Exponential Phase,0.1126230890988993
+Figure 3a,28,PCC ctrA transcript Stationary Phase,0.7174492944924786
+Figure 3a,29,PCC ctrA transcript Exponential Phase,0.1794756585666204
+Figure 3a,29,PCC ctrA transcript Stationary Phase,0.6634093490976628
+Figure 3a,30,PCC ctrA transcript Exponential Phase,0.1284990551572415
+Figure 3a,30,PCC ctrA transcript Stationary Phase,0.8275868070455824
+Figure 3a,31,PCC ctrA transcript Exponential Phase,0.1292789389314518
+Figure 3a,31,PCC ctrA transcript Stationary Phase,0.7464408021595956
+Figure 3a,32,PCC ctrA transcript Exponential Phase,0.1399221652566321
+Figure 3a,32,PCC ctrA transcript Stationary Phase,0.8699874899836386
+Figure 3a,33,PCC ctrA transcript Exponential Phase,0.09734422877338526
+Figure 3a,33,PCC ctrA transcript Stationary Phase,0.6559677028289848
+Figure 3a,34,PCC ctrA transcript Exponential Phase,0.1428670437275934
+Figure 3a,34,PCC ctrA transcript Stationary Phase,0.8333483882374112
+Figure 3a,35,PCC ctrA transcript Exponential Phase,0.1660984428035852
+Figure 3a,35,PCC ctrA transcript Stationary Phase,0.8208178474985833
+Figure 3a,36,PCC ctrA transcript Exponential Phase,0.1554480787119948
+Figure 3a,36,PCC ctrA transcript Stationary Phase,0.8166451736968464
+Figure 3a,37,PCC ctrA transcript Exponential Phase,0.1465722282208892
+Figure 3a,37,PCC ctrA transcript Stationary Phase,0.7781187625066139
+Figure 3a,38,PCC ctrA transcript Exponential Phase,0.1207600362793967
+Figure 3a,38,PCC ctrA transcript Stationary Phase,0.9604268108062282
+Figure 3a,39,PCC ctrA transcript Exponential Phase,0.1347633517009826
+Figure 3a,39,PCC ctrA transcript Stationary Phase,0.7304267334354302
+Figure 3a,40,PCC ctrA transcript Exponential Phase,0.2136174252157254
+Figure 3a,40,PCC ctrA transcript Stationary Phase,0.8194279623873706
+Figure 3a,41,PCC ctrA transcript Exponential Phase,0.1540356032983981
+Figure 3a,41,PCC ctrA transcript Stationary Phase,0.9114398287628545
+Figure 3a,42,PCC ctrA transcript Exponential Phase,0.2618324793674259
+Figure 3a,42,PCC ctrA transcript Stationary Phase,0.9510334502116945
+Figure 3a,43,PCC ctrA transcript Exponential Phase,0.2065799359270201
+Figure 3a,43,PCC ctrA transcript Stationary Phase,0.8434143944361139
+Figure 3a,44,PCC ctrA transcript Exponential Phase,0.1980779975924762
+Figure 3a,44,PCC ctrA transcript Stationary Phase,0.99346583945811
+Figure 3a,45,PCC ctrA transcript Exponential Phase,0.1293976685357026
+Figure 3a,45,PCC ctrA transcript Stationary Phase,0.8873662476130195
+Figure 3a,46,PCC ctrA transcript Exponential Phase,0.1902805950826339
+Figure 3a,46,PCC ctrA transcript Stationary Phase,0.9865156
+Figure 3a,47,PCC ctrA transcript Exponential Phase,0.1612415489080941
+Figure 3a,47,PCC ctrA transcript Stationary Phase,0.8912050221691517
+Figure 3a,48,PCC ctrA transcript Exponential Phase,0.1989898584155121
+Figure 3a,48,PCC ctrA transcript Stationary Phase,0.9172494534212688
+Figure 3a,49,PCC ctrA transcript Exponential Phase,0.1772499468347307
+Figure 3a,49,PCC ctrA transcript Stationary Phase,0.8366188765802498
+Figure 3a,50,PCC ctrA transcript Exponential Phase,0.1565842023597147
+Figure 3a,50,PCC ctrA transcript Stationary Phase,0.8889841545425179
+Figure 3a,51,PCC ctrA transcript Exponential Phase,0.09209414701634547
+Figure 3a,51,PCC ctrA transcript Stationary Phase,0.7345678790754163
+Figure 3a,52,PCC ctrA transcript Exponential Phase,0.16740718535044694
+Figure 3a,52,PCC ctrA transcript Stationary Phase,0.8304002082592778
+Figure 3a,53,PCC ctrA transcript Exponential Phase,0.04462214257656736
+Figure 3a,53,PCC ctrA transcript Stationary Phase,0.10849998996148942
+Figure 3b,2,PCC spmX transcript Exponential Phase,0.2349002965852642
+Figure 3b,2,PCC spmX transcript Stationary Phase,0.5384625106551133
+Figure 3b,2,Two-tailed Welch's t-test (p-values),2.1933010010934054e-44
+Figure 3b,3,PCC spmX transcript Exponential Phase,0.06068754313619193
+Figure 3b,3,PCC spmX transcript Stationary Phase,0.7141179667921242
+Figure 3b,4,PCC spmX transcript Exponential Phase,0.1842177145482191
+Figure 3b,4,PCC spmX transcript Stationary Phase,0.7214935373828953
+Figure 3b,5,PCC spmX transcript Exponential Phase,0.2838264987122301
+Figure 3b,5,PCC spmX transcript Stationary Phase,0.7726518142320173
+Figure 3b,6,PCC spmX transcript Exponential Phase,0.08623668159534413
+Figure 3b,6,PCC spmX transcript Stationary Phase,0.5747804832429483
+Figure 3b,7,PCC spmX transcript Exponential Phase,0.1125885956514291
+Figure 3b,7,PCC spmX transcript Stationary Phase,0.5665956010169533
+Figure 3b,8,PCC spmX transcript Exponential Phase,0.1539545474860831
+Figure 3b,8,PCC spmX transcript Stationary Phase,0.7471793886014523
+Figure 3b,9,PCC spmX transcript Exponential Phase,0.1164908382844621
+Figure 3b,9,PCC spmX transcript Stationary Phase,0.7251301008093173
+Figure 3b,10,PCC spmX transcript Exponential Phase,0.05144394582898533
+Figure 3b,10,PCC spmX transcript Stationary Phase,0.7205731762716383
+Figure 3b,11,PCC spmX transcript Exponential Phase,0.1520234676704341
+Figure 3b,11,PCC spmX transcript Stationary Phase,0.7299782996563953
+Figure 3b,12,PCC spmX transcript Exponential Phase,0.08177879380240913
+Figure 3b,12,PCC spmX transcript Stationary Phase,0.6293679256941033
+Figure 3b,13,PCC spmX transcript Exponential Phase,0.1771821909047291
+Figure 3b,13,PCC spmX transcript Stationary Phase,0.7187854544846033
+Figure 3b,14,PCC spmX transcript Exponential Phase,0.09065386505629613
+Figure 3b,14,PCC spmX transcript Stationary Phase,0.7247466441330523
+Figure 3b,15,PCC spmX transcript Exponential Phase,0.2440400192656422
+Figure 3b,15,PCC spmX transcript Stationary Phase,0.6260033734862893
+Figure 3b,16,PCC spmX transcript Exponential Phase,0.09911223022072713
+Figure 3b,16,PCC spmX transcript Stationary Phase,0.8788959990441163
+Figure 3b,17,PCC spmX transcript Exponential Phase,0.1277595201563411
+Figure 3b,17,PCC spmX transcript Stationary Phase,0.7424639902815683
+Figure 3b,18,PCC spmX transcript Exponential Phase,0.1982968864085961
+Figure 3b,18,PCC spmX transcript Stationary Phase,0.5792546228906543
+Figure 3b,19,PCC spmX transcript Exponential Phase,0.07130851937989544
+Figure 3b,19,PCC spmX transcript Stationary Phase,0.7603734705667433
+Figure 3b,20,PCC spmX transcript Exponential Phase,0.1618934773124431
+Figure 3b,20,PCC spmX transcript Stationary Phase,0.6004869441341842
+Figure 3b,21,PCC spmX transcript Exponential Phase,0.2289588249067341
+Figure 3b,21,PCC spmX transcript Stationary Phase,0.7731675461180483
+Figure 3b,22,PCC spmX transcript Exponential Phase,0.09146705449524807
+Figure 3b,22,PCC spmX transcript Stationary Phase,0.8013551948451678
+Figure 3b,23,PCC spmX transcript Exponential Phase,0.1792868174975058
+Figure 3b,23,PCC spmX transcript Stationary Phase,0.6946874646755935
+Figure 3b,24,PCC spmX transcript Exponential Phase,0.1940069333440153
+Figure 3b,24,PCC spmX transcript Stationary Phase,0.6239207488301437
+Figure 3b,25,PCC spmX transcript Exponential Phase,0.1790201848760839
+Figure 3b,25,PCC spmX transcript Stationary Phase,0.636736396360423
+Figure 3b,26,PCC spmX transcript Exponential Phase,0.2240076404303798
+Figure 3b,26,PCC spmX transcript Stationary Phase,0.7345219182326833
+Figure 3b,27,PCC spmX transcript Exponential Phase,0.1316441216501421
+Figure 3b,27,PCC spmX transcript Stationary Phase,0.7406455453945713
+Figure 3b,28,PCC spmX transcript Exponential Phase,0.1386411748893225
+Figure 3b,28,PCC spmX transcript Stationary Phase,0.8093422953159392
+Figure 3b,29,PCC spmX transcript Exponential Phase,0.111446615286875
+Figure 3b,29,PCC spmX transcript Stationary Phase,0.6138347861629206
+Figure 3b,30,PCC spmX transcript Exponential Phase,0.2840441251800812
+Figure 3b,30,PCC spmX transcript Stationary Phase,0.8614156727892368
+Figure 3b,31,PCC spmX transcript Exponential Phase,0.1296664681800552
+Figure 3b,31,PCC spmX transcript Stationary Phase,0.7426897472567984
+Figure 3b,32,PCC spmX transcript Exponential Phase,0.1728733571675735
+Figure 3b,32,PCC spmX transcript Stationary Phase,0.8071575783347246
+Figure 3b,33,PCC spmX transcript Exponential Phase,0.06170488321861524
+Figure 3b,33,PCC spmX transcript Stationary Phase,0.6616795539539655
+Figure 3b,34,PCC spmX transcript Exponential Phase,0.1054289850393943
+Figure 3b,34,PCC spmX transcript Stationary Phase,0.7858001540975925
+Figure 3b,35,PCC spmX transcript Exponential Phase,0.1503894176956261
+Figure 3b,35,PCC spmX transcript Stationary Phase,0.8255154098075588
+Figure 3b,36,PCC spmX transcript Exponential Phase,0.1485811267657727
+Figure 3b,36,PCC spmX transcript Stationary Phase,0.6493053415007697
+Figure 3b,37,PCC spmX transcript Exponential Phase,0.2059602084964861
+Figure 3b,37,PCC spmX transcript Stationary Phase,0.8195080774753774
+Figure 3b,38,PCC spmX transcript Exponential Phase,0.1755359822246169
+Figure 3b,38,PCC spmX transcript Stationary Phase,0.7515232711686012
+Figure 3b,39,PCC spmX transcript Exponential Phase,0.2144793627089794
+Figure 3b,39,PCC spmX transcript Stationary Phase,0.6442622780633946
+Figure 3b,40,PCC spmX transcript Exponential Phase,0.04711408476407954
+Figure 3b,40,PCC spmX transcript Stationary Phase,0.6823139819312786
+Figure 3b,41,PCC spmX transcript Exponential Phase,0.06727736978471911
+Figure 3b,41,PCC spmX transcript Stationary Phase,0.7118908766170564
+Figure 3b,42,PCC spmX transcript Exponential Phase,0.04980989107066967
+Figure 3b,42,PCC spmX transcript Stationary Phase,0.6452448032743374
+Figure 3b,43,PCC spmX transcript Exponential Phase,0.01762913417516168
+Figure 3b,43,PCC spmX transcript Stationary Phase,0.8299732551718346
+Figure 3b,44,PCC spmX transcript Exponential Phase,0.03861377696660201
+Figure 3b,44,PCC spmX transcript Stationary Phase,0.6699152979850554
+Figure 3b,45,PCC spmX transcript Exponential Phase,0.2290378765245797
+Figure 3b,45,PCC spmX transcript Stationary Phase,0.801416716814165
+Figure 3b,46,PCC spmX transcript Exponential Phase,0.1062292825653058
+Figure 3b,46,PCC spmX transcript Stationary Phase,0.6279476856526518
+Figure 3b,47,PCC spmX transcript Exponential Phase,0.08129118468283912
+Figure 3b,47,PCC spmX transcript Stationary Phase,0.7510480176861031
+Figure 3b,48,PCC spmX transcript Exponential Phase,0.01593944742494662
+Figure 3b,48,PCC spmX transcript Stationary Phase,0.8534387074324277
+Figure 3b,49,PCC spmX transcript Exponential Phase,0.06226266081564662
+Figure 3b,49,PCC spmX transcript Stationary Phase,0.727094117892067
+Figure 3b,50,PCC spmX transcript Exponential Phase,0.06983520564955266
+Figure 3b,50,PCC spmX transcript Stationary Phase,0.5816953677155934
+Figure 3b,51,PCC spmX transcript Exponential Phase,0.1235746339463641
+Figure 3b,51,PCC spmX transcript Stationary Phase,0.8992928571338297
+Figure 3b,52,PCC spmX transcript Exponential Phase,0.13448306928859394
+Figure 3b,52,PCC spmX transcript Stationary Phase,0.7165936393813216
+Figure 3b,53,PCC spmX transcript Exponential Phase,0.06759997675571354
+Figure 3b,53,PCC spmX transcript Stationary Phase,0.08727401038065442
+Supp Fig 11,2,PCC tmRNA,0.1477675809258885
+Supp Fig 11,3,PCC tmRNA,0.06602511132425548
+Supp Fig 11,4,PCC tmRNA,0.1397051860700685
+Supp Fig 11,5,PCC tmRNA,0.1169660792233225
+Supp Fig 11,6,PCC tmRNA,0.1338689584559255
+Supp Fig 11,7,PCC tmRNA,0.1782544968400685
+Supp Fig 11,8,PCC tmRNA,0.08978426556441546
+Supp Fig 11,9,PCC tmRNA,0.06878992972854348
+Supp Fig 11,10,PCC tmRNA,0.06318240451137028
+Supp Fig 11,11,PCC tmRNA,0.06622632209991608
+Supp Fig 11,12,PCC tmRNA,0.09673434897276648
+Supp Fig 11,13,PCC tmRNA,0.1140078652963815
+Supp Fig 11,14,PCC tmRNA,0.1113456743606205
+Supp Fig 11,15,PCC tmRNA,0.1340805376135585
+Supp Fig 11,16,PCC tmRNA,0.1004555499720985
+Supp Fig 11,17,PCC tmRNA,0.1599482864506355
+Supp Fig 11,18,PCC tmRNA,0.08898848416608149
+Supp Fig 11,19,PCC tmRNA,0.2122592228948955
+Supp Fig 11,20,PCC tmRNA,0.1257581047425245
+Supp Fig 11,21,PCC tmRNA,0.06451871546004467
+Supp Fig 11,22,PCC tmRNA,0.1213170426006512
+Supp Fig 11,23,PCC tmRNA,0.1636310409324954
+Supp Fig 11,24,PCC tmRNA,0.147367022817027
+Supp Fig 11,25,PCC tmRNA,0.05541569501526438
+Supp Fig 11,26,PCC tmRNA,0.03319964332903904
+Supp Fig 11,27,PCC tmRNA,0.1521222243783499
+Supp Fig 11,28,PCC tmRNA,0.1575618843771338
+Supp Fig 11,29,PCC tmRNA,0.0888434425364111
+Supp Fig 11,30,PCC tmRNA,0.09832386449678968
+Supp Fig 11,31,PCC tmRNA,0.04418110959104367
+Supp Fig 11,32,PCC tmRNA,0.1444353370096497
+Supp Fig 11,33,PCC tmRNA,0.1428003597624518
+Supp Fig 11,34,PCC tmRNA,0.01756685625797712
+Supp Fig 11,35,PCC tmRNA,0.04867908367410092
+Supp Fig 11,36,PCC tmRNA,0.05242577524801712
+Supp Fig 11,37,PCC tmRNA,0.04199099278705842
+Supp Fig 11,38,PCC tmRNA,0.1054434699209191
+Supp Fig 11,39,PCC tmRNA,0.1387323053050333
+Supp Fig 11,40,PCC tmRNA,0.1346971175781516
+Supp Fig 11,41,PCC tmRNA,0.04786046469219104
+Supp Fig 11,42,PCC tmRNA,0.07005209206376056
+Supp Fig 11,43,PCC tmRNA,0.1143851391396269
+Supp Fig 11,44,PCC tmRNA,0.08299376192384528
+Supp Fig 11,45,PCC tmRNA,0.1040467811177065
+Supp Fig 11,46,PCC tmRNA,0.1204096265638221
+Supp Fig 11,47,PCC tmRNA,0.07914775783101241
+Supp Fig 11,48,PCC tmRNA,0.1233110914376409
+Supp Fig 11,49,PCC tmRNA,0.1408951469506811
+Supp Fig 11,50,PCC tmRNA,0.09260476318325475
+Supp Fig 11,51,PCC tmRNA,0.05772502988462214
+Supp Fig 11,52,PCC tmRNA,0.10401666094158221
+Supp Fig 11,53,PCC tmRNA,0.04199540376532002
+Supp Fig 15,2,PCC +Replenishment 0h,0.61812215527324
+Supp Fig 15,2,PCC +Replenishment 3h,0.1392431951921254
+Supp Fig 15,2,PCC No Replenishment 0h,0.5944681757750501
+Supp Fig 15,2,PCC No Replenishment 3h,0.6348351184177939
+Supp Fig 15,3,PCC +Replenishment 0h,0.612141857050585
+Supp Fig 15,3,PCC +Replenishment 3h,0.1364573128737844
+Supp Fig 15,3,PCC No Replenishment 0h,0.604309741001922
+Supp Fig 15,3,PCC No Replenishment 3h,0.6997548814215849
+Supp Fig 15,4,PCC +Replenishment 0h,0.619259259944824
+Supp Fig 15,4,PCC +Replenishment 3h,0.1491090874959894
+Supp Fig 15,4,PCC No Replenishment 0h,0.62711181717216
+Supp Fig 15,4,PCC No Replenishment 3h,0.6959175201658679
+Supp Fig 15,5,PCC +Replenishment 0h,0.630951002385059
+Supp Fig 15,5,PCC +Replenishment 3h,0.2317012501863014
+Supp Fig 15,5,PCC No Replenishment 0h,0.6480486851567131
+Supp Fig 15,5,PCC No Replenishment 3h,0.67018535903544
+Supp Fig 15,6,PCC +Replenishment 0h,0.628028506147959
+Supp Fig 15,6,PCC +Replenishment 3h,0.1833052305488294
+Supp Fig 15,6,PCC No Replenishment 0h,0.651876947075934
+Supp Fig 15,6,PCC No Replenishment 3h,0.604658331011426
+Supp Fig 15,7,PCC +Replenishment 0h,0.617663786999584
+Supp Fig 15,7,PCC +Replenishment 3h,0.1822164771386934
+Supp Fig 15,7,PCC No Replenishment 0h,0.6986446648247471
+Supp Fig 15,7,PCC No Replenishment 3h,0.718761115700129
+Supp Fig 15,8,PCC +Replenishment 0h,0.601226226199178
+Supp Fig 15,8,PCC +Replenishment 3h,0.0670107109119664
+Supp Fig 15,8,PCC No Replenishment 0h,0.6196148988952621
+Supp Fig 15,8,PCC No Replenishment 3h,0.7134550389359939
+Supp Fig 15,9,PCC +Replenishment 0h,0.630825537959834
+Supp Fig 15,9,PCC +Replenishment 3h,0.1971830367049754
+Supp Fig 15,9,PCC No Replenishment 0h,0.5910676372642871
+Supp Fig 15,9,PCC No Replenishment 3h,0.666429776096982
+Supp Fig 15,10,PCC +Replenishment 0h,0.604260969544522
+Supp Fig 15,10,PCC +Replenishment 3h,0.1325287857927034
+Supp Fig 15,10,PCC No Replenishment 0h,0.590938155054278
+Supp Fig 15,10,PCC No Replenishment 3h,0.629313136035396
+Supp Fig 15,11,PCC +Replenishment 0h,0.605492158269277
+Supp Fig 15,11,PCC +Replenishment 3h,0.09468550082341841
+Supp Fig 15,11,PCC No Replenishment 0h,0.6310969708428531
+Supp Fig 15,11,PCC No Replenishment 3h,0.62622867770725
+Supp Fig 15,12,PCC +Replenishment 0h,0.620349785179772
+Supp Fig 15,12,PCC +Replenishment 3h,0.2012960238460464
+Supp Fig 15,12,PCC No Replenishment 0h,0.6335863431429961
+Supp Fig 15,12,PCC No Replenishment 3h,0.690801894446028
+Supp Fig 15,13,PCC +Replenishment 0h,0.596256056092286
+Supp Fig 15,13,PCC +Replenishment 3h,0.09751529638609141
+Supp Fig 15,13,PCC No Replenishment 0h,0.7314691536647001
+Supp Fig 15,13,PCC No Replenishment 3h,0.659880674953247
+Supp Fig 15,14,PCC +Replenishment 0h,0.634713797596124
+Supp Fig 15,14,PCC +Replenishment 3h,0.1796753751117664
+Supp Fig 15,14,PCC No Replenishment 0h,0.7016326279075
+Supp Fig 15,14,PCC No Replenishment 3h,0.6841155902457979
+Supp Fig 15,15,PCC +Replenishment 0h,0.605116038204943
+Supp Fig 15,15,PCC +Replenishment 3h,0.1109601925934034
+Supp Fig 15,15,PCC No Replenishment 0h,0.6431418180781101
+Supp Fig 15,15,PCC No Replenishment 3h,0.6309530752705069
+Supp Fig 15,16,PCC +Replenishment 0h,0.610032545413437
+Supp Fig 15,16,PCC +Replenishment 3h,0.1900941715623464
+Supp Fig 15,16,PCC No Replenishment 0h,0.5574745847165401
+Supp Fig 15,16,PCC No Replenishment 3h,0.647373760118417
+Supp Fig 15,17,PCC +Replenishment 0h,0.616874418179137
+Supp Fig 15,17,PCC +Replenishment 3h,0.1769766255536584
+Supp Fig 15,17,PCC No Replenishment 0h,0.7489012807706791
+Supp Fig 15,17,PCC No Replenishment 3h,0.648183004906481
+Supp Fig 15,18,PCC +Replenishment 0h,0.622456651626917
+Supp Fig 15,18,PCC +Replenishment 3h,0.1620779927839724
+Supp Fig 15,18,PCC No Replenishment 0h,0.705983641780852
+Supp Fig 15,18,PCC No Replenishment 3h,0.7419865351310929
+Supp Fig 15,19,PCC +Replenishment 0h,0.622358001702462
+Supp Fig 15,19,PCC +Replenishment 3h,0.1397152981604384
+Supp Fig 15,19,PCC No Replenishment 0h,0.6354373936942791
+Supp Fig 15,19,PCC No Replenishment 3h,0.7131981761090039
+Supp Fig 15,20,PCC +Replenishment 0h,0.630602721281812
+Supp Fig 15,20,PCC +Replenishment 3h,0.1402684352008924
+Supp Fig 15,20,PCC No Replenishment 0h,0.5623032158784381
+Supp Fig 15,20,PCC No Replenishment 3h,0.711744923764554
+Supp Fig 15,21,PCC +Replenishment 0h,0.60303409666012
+Supp Fig 15,21,PCC +Replenishment 3h,0.1178074730762764
+Supp Fig 15,21,PCC No Replenishment 0h,0.7529590651351531
+Supp Fig 15,21,PCC No Replenishment 3h,0.677126603736837
+Supp Fig 15,22,PCC +Replenishment 0h,0.6354538718291503
+Supp Fig 15,22,PCC +Replenishment 3h,0.1676626153847657
+Supp Fig 15,22,PCC No Replenishment 0h,0.6774021765755073
+Supp Fig 15,22,PCC No Replenishment 3h,0.7423006204327647
+Supp Fig 15,23,PCC +Replenishment 0h,0.6570256516521296
+Supp Fig 15,23,PCC +Replenishment 3h,0.09405881318282018
+Supp Fig 15,23,PCC No Replenishment 0h,0.5930850193053687
+Supp Fig 15,23,PCC No Replenishment 3h,0.7271439126249358
+Supp Fig 15,24,PCC +Replenishment 0h,0.6346660382159554
+Supp Fig 15,24,PCC +Replenishment 3h,0.1300331082758843
+Supp Fig 15,24,PCC No Replenishment 0h,0.6489856760592732
+Supp Fig 15,24,PCC No Replenishment 3h,0.6787235167384722
+Supp Fig 15,25,PCC +Replenishment 0h,0.6384130602761451
+Supp Fig 15,25,PCC +Replenishment 3h,0.1260538994458836
+Supp Fig 15,25,PCC No Replenishment 0h,0.6535774611503289
+Supp Fig 15,25,PCC No Replenishment 3h,0.6650264474215334
+Supp Fig 15,26,PCC +Replenishment 0h,0.6547769183725628
+Supp Fig 15,26,PCC +Replenishment 3h,0.1707947307130515
+Supp Fig 15,26,PCC No Replenishment 0h,0.6687457803396984
+Supp Fig 15,26,PCC No Replenishment 3h,0.7163348433341273
+Supp Fig 15,27,PCC +Replenishment 0h,0.6464884126710374
+Supp Fig 15,27,PCC +Replenishment 3h,0.1541323545788991
+Supp Fig 15,27,PCC No Replenishment 0h,0.6234946461436273
+Supp Fig 15,27,PCC No Replenishment 3h,0.6650457369227657
+Supp Fig 15,28,PCC +Replenishment 0h,0.6389047928929485
+Supp Fig 15,28,PCC +Replenishment 3h,0.1125918846411266
+Supp Fig 15,28,PCC No Replenishment 0h,0.6778287324998928
+Supp Fig 15,28,PCC No Replenishment 3h,0.6986818324909637
+Supp Fig 15,29,PCC +Replenishment 0h,0.6533857437806762
+Supp Fig 15,29,PCC +Replenishment 3h,0.08786251036406972
+Supp Fig 15,29,PCC No Replenishment 0h,0.749406184293522
+Supp Fig 15,29,PCC No Replenishment 3h,0.6252745134501508
+Supp Fig 15,30,PCC +Replenishment 0h,0.6604756696010484
+Supp Fig 15,30,PCC +Replenishment 3h,0.1822934573305987
+Supp Fig 15,30,PCC No Replenishment 0h,0.6401683152896416
+Supp Fig 15,30,PCC No Replenishment 3h,0.7779532193671154
+Supp Fig 15,31,PCC +Replenishment 0h,0.6490310953769101
+Supp Fig 15,31,PCC +Replenishment 3h,0.09096379133176112
+Supp Fig 15,31,PCC No Replenishment 0h,0.6459972979182579
+Supp Fig 15,31,PCC No Replenishment 3h,0.7078101552676617
+Supp Fig 15,32,PCC +Replenishment 0h,0.6399686357441322
+Supp Fig 15,32,PCC +Replenishment 3h,0.1341794922411872
+Supp Fig 15,32,PCC No Replenishment 0h,0.6739419880662265
+Supp Fig 15,32,PCC No Replenishment 3h,0.6903376144960918
+Supp Fig 15,33,PCC +Replenishment 0h,0.6471380548709816
+Supp Fig 15,33,PCC +Replenishment 3h,0.1682856249662467
+Supp Fig 15,33,PCC No Replenishment 0h,0.692258756688947
+Supp Fig 15,33,PCC No Replenishment 3h,0.7264572905422848
+Supp Fig 15,34,PCC +Replenishment 0h,0.6488316384190119
+Supp Fig 15,34,PCC +Replenishment 3h,0.1552991839994353
+Supp Fig 15,34,PCC No Replenishment 0h,0.6687583503817947
+Supp Fig 15,34,PCC No Replenishment 3h,0.7358636923960656
+Supp Fig 15,35,PCC +Replenishment 0h,0.6348862019502614
+Supp Fig 15,35,PCC +Replenishment 3h,0.1836735482062854
+Supp Fig 15,35,PCC No Replenishment 0h,0.6939759811873347
+Supp Fig 15,35,PCC No Replenishment 3h,0.7781433610935633
+Supp Fig 15,36,PCC +Replenishment 0h,0.6206157078787299
+Supp Fig 15,36,PCC +Replenishment 3h,0.1296391253400414
+Supp Fig 15,36,PCC No Replenishment 0h,0.8417228909511343
+Supp Fig 15,36,PCC No Replenishment 3h,0.7080926763345828
+Supp Fig 15,37,PCC +Replenishment 0h,0.6557112104959587
+Supp Fig 15,37,PCC +Replenishment 3h,0.1200651589820731
+Supp Fig 15,37,PCC No Replenishment 0h,0.7179014252417579
+Supp Fig 15,37,PCC No Replenishment 3h,0.7573659454013987
+Supp Fig 15,38,PCC +Replenishment 0h,0.6519059292883546
+Supp Fig 15,38,PCC +Replenishment 3h,0.1828827851072389
+Supp Fig 15,38,PCC No Replenishment 0h,0.6770960448530867
+Supp Fig 15,38,PCC No Replenishment 3h,0.6960638532058027
+Supp Fig 15,39,PCC +Replenishment 0h,0.653618699014771
+Supp Fig 15,39,PCC +Replenishment 3h,0.1185847694094495
+Supp Fig 15,39,PCC No Replenishment 0h,0.6715711793939527
+Supp Fig 15,39,PCC No Replenishment 3h,0.6870335784500231
+Supp Fig 15,40,PCC +Replenishment 0h,0.6363301585093599
+Supp Fig 15,40,PCC +Replenishment 3h,0.1469502669122551
+Supp Fig 15,40,PCC No Replenishment 0h,0.7646618644808499
+Supp Fig 15,40,PCC No Replenishment 3h,0.6909387781167402
+Supp Fig 15,41,PCC +Replenishment 0h,0.6577552941969198
+Supp Fig 15,41,PCC +Replenishment 3h,0.1345791265619575
+Supp Fig 15,41,PCC No Replenishment 0h,0.5968003700603979
+Supp Fig 15,41,PCC No Replenishment 3h,0.7258805044623708
+Supp Fig 15,42,PCC +Replenishment 0h,0.6564362725893851
+Supp Fig 15,42,PCC +Replenishment 3h,0.1254997582253617
+Supp Fig 15,42,PCC No Replenishment 0h,0.5965368628249968
+Supp Fig 15,42,PCC No Replenishment 3h,0.7190713099254464
+Supp Fig 15,43,PCC +Replenishment 0h,0.6424155964258953
+Supp Fig 15,43,PCC +Replenishment 3h,0.0944617085176174
+Supp Fig 15,43,PCC No Replenishment 0h,0.711891569454824
+Supp Fig 15,43,PCC No Replenishment 3h,0.7557446824504295
+Supp Fig 15,44,PCC +Replenishment 0h,0.6532346977547447
+Supp Fig 15,44,PCC +Replenishment 3h,0.1079175770375025
+Supp Fig 15,44,PCC No Replenishment 0h,0.7347481651641485
+Supp Fig 15,44,PCC No Replenishment 3h,0.6983313816350218
+Supp Fig 15,45,PCC +Replenishment 0h,0.6593076912023644
+Supp Fig 15,45,PCC +Replenishment 3h,0.1715665165765177
+Supp Fig 15,45,PCC No Replenishment 0h,0.6810593613434145
+Supp Fig 15,45,PCC No Replenishment 3h,0.7156964163782833
+Supp Fig 15,46,PCC +Replenishment 0h,0.6424311438945869
+Supp Fig 15,46,PCC +Replenishment 3h,0.0003347645961593888
+Supp Fig 15,46,PCC No Replenishment 0h,0.5554712517948572
+Supp Fig 15,46,PCC No Replenishment 3h,0.6966324727734021
+Supp Fig 15,47,PCC +Replenishment 0h,0.6435066300283377
+Supp Fig 15,47,PCC +Replenishment 3h,0.07989102271208613
+Supp Fig 15,47,PCC No Replenishment 0h,0.7548425225393858
+Supp Fig 15,47,PCC No Replenishment 3h,0.7015060049794135
+Supp Fig 15,48,PCC +Replenishment 0h,0.6377939605299775
+Supp Fig 15,48,PCC +Replenishment 3h,0.08999247619594127
+Supp Fig 15,48,PCC No Replenishment 0h,0.6965255327741039
+Supp Fig 15,48,PCC No Replenishment 3h,0.7728017413192763
+Supp Fig 15,49,PCC +Replenishment 0h,0.6274222615296018
+Supp Fig 15,49,PCC +Replenishment 3h,0.09921701879443653
+Supp Fig 15,49,PCC No Replenishment 0h,0.7574381936944024
+Supp Fig 15,49,PCC No Replenishment 3h,0.6769958567078111
+Supp Fig 15,50,PCC +Replenishment 0h,0.6179965864923099
+Supp Fig 15,50,PCC +Replenishment 3h,0.1296324675308972
+Supp Fig 15,50,PCC No Replenishment 0h,0.6627068126174799
+Supp Fig 15,50,PCC No Replenishment 3h,0.7030772475774876
+Supp Fig 15,51,PCC +Replenishment 0h,0.6463283204852335
+Supp Fig 15,51,PCC +Replenishment 3h,0.1336808009299419
+Supp Fig 15,51,PCC No Replenishment 0h,0.6944160079340365
+Supp Fig 15,51,PCC No Replenishment 3h,0.7167031047380219
+Supp Fig 15,52,PCC +Replenishment 0h,0.633440430353611
+Supp Fig 15,52,PCC +Replenishment 3h,0.1370521566007035
+Supp Fig 15,52,PCC No Replenishment 0h,0.6670616647770942
+Supp Fig 15,52,PCC No Replenishment 3h,0.6964387100848768
+Supp Fig 15,53,PCC +Replenishment 0h,0.017669508755734073
+Supp Fig 15,53,PCC +Replenishment 3h,0.04119411133535389
+Supp Fig 15,53,PCC No Replenishment 0h,0.060162675458645176
+Supp Fig 15,53,PCC No Replenishment 3h,0.04005419857607524
+Supp Fig 1a,2,Exponential phase,1
+Supp Fig 1a,2,Stationary phase,4
+Supp Fig 1a,2,Puromycin,3
+Supp Fig 1a,2,CCCP,3
+Supp Fig 1a,2,CCCP+Chloramphenicol,2
+Supp Fig 1a,2,Chloramphenicol,1
+Supp Fig 1a,2,Two-tailed Welch's t-test (p-values),exp-stat
+Supp Fig 1a,2,(col U),2.8728461108692186e-35
+Supp Fig 1a,3,Exponential phase,1
+Supp Fig 1a,3,Stationary phase,4
+Supp Fig 1a,3,Puromycin,5
+Supp Fig 1a,3,CCCP,3
+Supp Fig 1a,3,CCCP+Chloramphenicol,1
+Supp Fig 1a,3,Chloramphenicol,1
+Supp Fig 1a,3,Two-tailed Welch's t-test (p-values),exp-puro
+Supp Fig 1a,3,(col U),1.3824031234493845e-14
+Supp Fig 1a,4,Exponential phase,2
+Supp Fig 1a,4,Stationary phase,6
+Supp Fig 1a,4,Puromycin,4
+Supp Fig 1a,4,CCCP,2
+Supp Fig 1a,4,CCCP+Chloramphenicol,2
+Supp Fig 1a,4,Chloramphenicol,0
+Supp Fig 1a,4,Two-tailed Welch's t-test (p-values),exp-cccp
+Supp Fig 1a,4,(col U),1.9990030847451027e-20
+Supp Fig 1a,5,Exponential phase,3
+Supp Fig 1a,5,Stationary phase,4
+Supp Fig 1a,5,Puromycin,2
+Supp Fig 1a,5,CCCP,2
+Supp Fig 1a,5,CCCP+Chloramphenicol,1
+Supp Fig 1a,5,Chloramphenicol,0
+Supp Fig 1a,5,Two-tailed Welch's t-test (p-values),exp-cccp+chlor
+Supp Fig 1a,5,(col U),0.00019884068527917757
+Supp Fig 1a,6,Exponential phase,2
+Supp Fig 1a,6,Stationary phase,5
+Supp Fig 1a,6,Puromycin,4
+Supp Fig 1a,6,CCCP,3
+Supp Fig 1a,6,CCCP+Chloramphenicol,1
+Supp Fig 1a,6,Chloramphenicol,0
+Supp Fig 1a,6,Two-tailed Welch's t-test (p-values),exp-chlor
+Supp Fig 1a,6,(col U),4.631498270849566e-27
+Supp Fig 1a,7,Exponential phase,2
+Supp Fig 1a,7,Stationary phase,5
+Supp Fig 1a,7,Puromycin,3
+Supp Fig 1a,7,CCCP,3
+Supp Fig 1a,7,CCCP+Chloramphenicol,1
+Supp Fig 1a,7,Chloramphenicol,1
+Supp Fig 1a,7,Two-tailed Welch's t-test (p-values), stat-puro
+Supp Fig 1a,7,(col U),9.70169519293867e-07
+Supp Fig 1a,8,Exponential phase,4
+Supp Fig 1a,8,Stationary phase,6
+Supp Fig 1a,8,Puromycin,4
+Supp Fig 1a,8,CCCP,3
+Supp Fig 1a,8,CCCP+Chloramphenicol,2
+Supp Fig 1a,8,Chloramphenicol,1
+Supp Fig 1a,8,Two-tailed Welch's t-test (p-values),stat-cccp
+Supp Fig 1a,8,(col U),6.41002706795825e-11
+Supp Fig 1a,9,Exponential phase,3
+Supp Fig 1a,9,Stationary phase,5
+Supp Fig 1a,9,Puromycin,4
+Supp Fig 1a,9,CCCP,3
+Supp Fig 1a,9,CCCP+Chloramphenicol,1
+Supp Fig 1a,9,Chloramphenicol,1
+Supp Fig 1a,9,Two-tailed Welch's t-test (p-values),stat-cccp+chlor
+Supp Fig 1a,9,(col U),5.831621429183119e-43
+Supp Fig 1a,10,Exponential phase,2
+Supp Fig 1a,10,Stationary phase,3
+Supp Fig 1a,10,Puromycin,2
+Supp Fig 1a,10,CCCP,5
+Supp Fig 1a,10,CCCP+Chloramphenicol,2
+Supp Fig 1a,10,Chloramphenicol,1
+Supp Fig 1a,10,Two-tailed Welch's t-test (p-values),stat-chlor
+Supp Fig 1a,10,(col U),7.890741061577303e-60
+Supp Fig 1a,11,Exponential phase,1
+Supp Fig 1a,11,Stationary phase,3
+Supp Fig 1a,11,Puromycin,4
+Supp Fig 1a,11,CCCP,3
+Supp Fig 1a,11,CCCP+Chloramphenicol,4
+Supp Fig 1a,11,Chloramphenicol,0
+Supp Fig 1a,12,Exponential phase,2
+Supp Fig 1a,12,Stationary phase,6
+Supp Fig 1a,12,Puromycin,2
+Supp Fig 1a,12,CCCP,4
+Supp Fig 1a,12,CCCP+Chloramphenicol,2
+Supp Fig 1a,12,Chloramphenicol,1
+Supp Fig 1a,13,Exponential phase,3
+Supp Fig 1a,13,Stationary phase,4
+Supp Fig 1a,13,Puromycin,2
+Supp Fig 1a,13,CCCP,3
+Supp Fig 1a,13,CCCP+Chloramphenicol,1
+Supp Fig 1a,13,Chloramphenicol,0
+Supp Fig 1a,14,Exponential phase,2
+Supp Fig 1a,14,Stationary phase,3
+Supp Fig 1a,14,Puromycin,2
+Supp Fig 1a,14,CCCP,4
+Supp Fig 1a,14,CCCP+Chloramphenicol,1
+Supp Fig 1a,14,Chloramphenicol,1
+Supp Fig 1a,15,Exponential phase,3
+Supp Fig 1a,15,Stationary phase,4
+Supp Fig 1a,15,Puromycin,3
+Supp Fig 1a,15,CCCP,2
+Supp Fig 1a,15,CCCP+Chloramphenicol,2
+Supp Fig 1a,15,Chloramphenicol,0
+Supp Fig 1a,16,Exponential phase,2
+Supp Fig 1a,16,Stationary phase,6
+Supp Fig 1a,16,Puromycin,4
+Supp Fig 1a,16,CCCP,3
+Supp Fig 1a,16,CCCP+Chloramphenicol,1
+Supp Fig 1a,16,Chloramphenicol,1
+Supp Fig 1a,17,Exponential phase,3
+Supp Fig 1a,17,Stationary phase,3
+Supp Fig 1a,17,Puromycin,2
+Supp Fig 1a,17,CCCP,4
+Supp Fig 1a,17,CCCP+Chloramphenicol,1
+Supp Fig 1a,17,Chloramphenicol,1
+Supp Fig 1a,18,Exponential phase,4
+Supp Fig 1a,18,Stationary phase,3
+Supp Fig 1a,18,Puromycin,4
+Supp Fig 1a,18,CCCP,3
+Supp Fig 1a,18,CCCP+Chloramphenicol,2
+Supp Fig 1a,18,Chloramphenicol,1
+Supp Fig 1a,19,Exponential phase,2
+Supp Fig 1a,19,Stationary phase,4
+Supp Fig 1a,19,Puromycin,4
+Supp Fig 1a,19,CCCP,4
+Supp Fig 1a,19,CCCP+Chloramphenicol,1
+Supp Fig 1a,19,Chloramphenicol,0
+Supp Fig 1a,20,Exponential phase,2
+Supp Fig 1a,20,Stationary phase,3
+Supp Fig 1a,20,Puromycin,3
+Supp Fig 1a,20,CCCP,4
+Supp Fig 1a,20,CCCP+Chloramphenicol,2
+Supp Fig 1a,20,Chloramphenicol,1
+Supp Fig 1a,21,Exponential phase,2
+Supp Fig 1a,21,Stationary phase,3
+Supp Fig 1a,21,Puromycin,4
+Supp Fig 1a,21,CCCP,4
+Supp Fig 1a,21,CCCP+Chloramphenicol,2
+Supp Fig 1a,21,Chloramphenicol,1
+Supp Fig 1a,22,Exponential phase,2
+Supp Fig 1a,22,Stationary phase,3
+Supp Fig 1a,22,Puromycin,5
+Supp Fig 1a,22,CCCP,4
+Supp Fig 1a,22,CCCP+Chloramphenicol,1
+Supp Fig 1a,22,Chloramphenicol,1
+Supp Fig 1a,23,Exponential phase,1
+Supp Fig 1a,23,Stationary phase,4
+Supp Fig 1a,23,Puromycin,3
+Supp Fig 1a,23,CCCP,4
+Supp Fig 1a,23,CCCP+Chloramphenicol,1
+Supp Fig 1a,23,Chloramphenicol,1
+Supp Fig 1a,24,Exponential phase,0
+Supp Fig 1a,24,Stationary phase,4
+Supp Fig 1a,24,Puromycin,3
+Supp Fig 1a,24,CCCP,4
+Supp Fig 1a,24,CCCP+Chloramphenicol,0
+Supp Fig 1a,24,Chloramphenicol,1
+Supp Fig 1a,25,Exponential phase,1
+Supp Fig 1a,25,Stationary phase,4
+Supp Fig 1a,25,Puromycin,1
+Supp Fig 1a,25,CCCP,4
+Supp Fig 1a,25,CCCP+Chloramphenicol,3
+Supp Fig 1a,25,Chloramphenicol,1
+Supp Fig 1a,26,Exponential phase,2
+Supp Fig 1a,26,Stationary phase,2
+Supp Fig 1a,26,Puromycin,3
+Supp Fig 1a,26,CCCP,4
+Supp Fig 1a,26,CCCP+Chloramphenicol,2
+Supp Fig 1a,26,Chloramphenicol,0
+Supp Fig 1a,27,Exponential phase,3
+Supp Fig 1a,27,Stationary phase,6
+Supp Fig 1a,27,Puromycin,3
+Supp Fig 1a,27,CCCP,3
+Supp Fig 1a,27,CCCP+Chloramphenicol,2
+Supp Fig 1a,27,Chloramphenicol,0
+Supp Fig 1a,28,Exponential phase,2
+Supp Fig 1a,28,Stationary phase,3
+Supp Fig 1a,28,Puromycin,4
+Supp Fig 1a,28,CCCP,3
+Supp Fig 1a,28,CCCP+Chloramphenicol,2
+Supp Fig 1a,28,Chloramphenicol,0
+Supp Fig 1a,29,Exponential phase,3
+Supp Fig 1a,29,Stationary phase,5
+Supp Fig 1a,29,Puromycin,3
+Supp Fig 1a,29,CCCP,3
+Supp Fig 1a,29,CCCP+Chloramphenicol,2
+Supp Fig 1a,29,Chloramphenicol,0
+Supp Fig 1a,30,Exponential phase,2
+Supp Fig 1a,30,Stationary phase,3
+Supp Fig 1a,30,Puromycin,4
+Supp Fig 1a,30,CCCP,4
+Supp Fig 1a,30,CCCP+Chloramphenicol,2
+Supp Fig 1a,30,Chloramphenicol,1
+Supp Fig 1a,31,Exponential phase,2
+Supp Fig 1a,31,Stationary phase,5
+Supp Fig 1a,31,Puromycin,5
+Supp Fig 1a,31,CCCP,1
+Supp Fig 1a,31,CCCP+Chloramphenicol,2
+Supp Fig 1a,31,Chloramphenicol,1
+Supp Fig 1a,32,Exponential phase,2
+Supp Fig 1a,32,Stationary phase,6
+Supp Fig 1a,32,Puromycin,3
+Supp Fig 1a,32,CCCP,2
+Supp Fig 1a,32,CCCP+Chloramphenicol,3
+Supp Fig 1a,32,Chloramphenicol,0
+Supp Fig 1a,33,Exponential phase,2
+Supp Fig 1a,33,Stationary phase,3
+Supp Fig 1a,33,Puromycin,3
+Supp Fig 1a,33,CCCP,2
+Supp Fig 1a,33,CCCP+Chloramphenicol,1
+Supp Fig 1a,33,Chloramphenicol,0
+Supp Fig 1a,34,Exponential phase,3
+Supp Fig 1a,34,Stationary phase,2
+Supp Fig 1a,34,Puromycin,2
+Supp Fig 1a,34,CCCP,3
+Supp Fig 1a,34,CCCP+Chloramphenicol,1
+Supp Fig 1a,34,Chloramphenicol,0
+Supp Fig 1a,35,Exponential phase,3
+Supp Fig 1a,35,Stationary phase,5
+Supp Fig 1a,35,Puromycin,3
+Supp Fig 1a,35,CCCP,1
+Supp Fig 1a,35,CCCP+Chloramphenicol,1
+Supp Fig 1a,35,Chloramphenicol,0
+Supp Fig 1a,36,Exponential phase,1
+Supp Fig 1a,36,Stationary phase,7
+Supp Fig 1a,36,Puromycin,5
+Supp Fig 1a,36,CCCP,4
+Supp Fig 1a,36,CCCP+Chloramphenicol,3
+Supp Fig 1a,36,Chloramphenicol,1
+Supp Fig 1a,37,Exponential phase,4
+Supp Fig 1a,37,Stationary phase,5
+Supp Fig 1a,37,Puromycin,1
+Supp Fig 1a,37,CCCP,4
+Supp Fig 1a,37,CCCP+Chloramphenicol,2
+Supp Fig 1a,37,Chloramphenicol,0
+Supp Fig 1a,38,Exponential phase,1
+Supp Fig 1a,38,Stationary phase,5
+Supp Fig 1a,38,Puromycin,3
+Supp Fig 1a,38,CCCP,5
+Supp Fig 1a,38,CCCP+Chloramphenicol,1
+Supp Fig 1a,38,Chloramphenicol,2
+Supp Fig 1a,39,Exponential phase,2
+Supp Fig 1a,39,Stationary phase,5
+Supp Fig 1a,39,Puromycin,3
+Supp Fig 1a,39,CCCP,4
+Supp Fig 1a,39,CCCP+Chloramphenicol,2
+Supp Fig 1a,39,Chloramphenicol,1
+Supp Fig 1a,40,Exponential phase,2
+Supp Fig 1a,40,Stationary phase,5
+Supp Fig 1a,40,Puromycin,4
+Supp Fig 1a,40,CCCP,4
+Supp Fig 1a,40,CCCP+Chloramphenicol,2
+Supp Fig 1a,40,Chloramphenicol,1
+Supp Fig 1a,41,Exponential phase,1
+Supp Fig 1a,41,Stationary phase,3
+Supp Fig 1a,41,Puromycin,4
+Supp Fig 1a,41,CCCP,5
+Supp Fig 1a,41,CCCP+Chloramphenicol,1
+Supp Fig 1a,41,Chloramphenicol,0
+Supp Fig 1a,42,Exponential phase,2
+Supp Fig 1a,42,Stationary phase,4
+Supp Fig 1a,42,Puromycin,4
+Supp Fig 1a,42,CCCP,3
+Supp Fig 1a,42,CCCP+Chloramphenicol,1
+Supp Fig 1a,42,Chloramphenicol,1
+Supp Fig 1a,43,Exponential phase,1
+Supp Fig 1a,43,Stationary phase,5
+Supp Fig 1a,43,Puromycin,3
+Supp Fig 1a,43,CCCP,2
+Supp Fig 1a,43,CCCP+Chloramphenicol,1
+Supp Fig 1a,43,Chloramphenicol,0
+Supp Fig 1a,44,Exponential phase,2
+Supp Fig 1a,44,Stationary phase,4
+Supp Fig 1a,44,Puromycin,4
+Supp Fig 1a,44,CCCP,3
+Supp Fig 1a,44,CCCP+Chloramphenicol,1
+Supp Fig 1a,44,Chloramphenicol,1
+Supp Fig 1a,45,Exponential phase,2
+Supp Fig 1a,45,Stationary phase,6
+Supp Fig 1a,45,Puromycin,5
+Supp Fig 1a,45,CCCP,2
+Supp Fig 1a,45,CCCP+Chloramphenicol,2
+Supp Fig 1a,45,Chloramphenicol,2
+Supp Fig 1a,46,Exponential phase,3
+Supp Fig 1a,46,Stationary phase,4
+Supp Fig 1a,46,Puromycin,1
+Supp Fig 1a,46,CCCP,3
+Supp Fig 1a,46,CCCP+Chloramphenicol,1
+Supp Fig 1a,46,Chloramphenicol,2
+Supp Fig 1a,47,Exponential phase,2
+Supp Fig 1a,47,Stationary phase,5
+Supp Fig 1a,47,Puromycin,4
+Supp Fig 1a,47,CCCP,2
+Supp Fig 1a,47,CCCP+Chloramphenicol,3
+Supp Fig 1a,47,Chloramphenicol,0
+Supp Fig 1a,48,Exponential phase,2
+Supp Fig 1a,48,Stationary phase,5
+Supp Fig 1a,48,Puromycin,3
+Supp Fig 1a,48,CCCP,4
+Supp Fig 1a,48,CCCP+Chloramphenicol,2
+Supp Fig 1a,48,Chloramphenicol,0
+Supp Fig 1a,49,Exponential phase,2
+Supp Fig 1a,49,Stationary phase,4
+Supp Fig 1a,49,Puromycin,3
+Supp Fig 1a,49,CCCP,4
+Supp Fig 1a,49,CCCP+Chloramphenicol,0
+Supp Fig 1a,49,Chloramphenicol,1
+Supp Fig 1a,50,Exponential phase,2
+Supp Fig 1a,50,Stationary phase,6
+Supp Fig 1a,50,Puromycin,1
+Supp Fig 1a,50,CCCP,3
+Supp Fig 1a,50,CCCP+Chloramphenicol,3
+Supp Fig 1a,50,Chloramphenicol,2
+Supp Fig 1a,51,Exponential phase,2
+Supp Fig 1a,51,Stationary phase,5
+Supp Fig 1a,51,Puromycin,2
+Supp Fig 1a,51,CCCP,3
+Supp Fig 1a,51,CCCP+Chloramphenicol,2
+Supp Fig 1a,51,Chloramphenicol,0
+Supp Fig 1a,52,Exponential phase,3
+Supp Fig 1a,52,Stationary phase,3
+Supp Fig 1a,52,Puromycin,5
+Supp Fig 1a,52,CCCP,3
+Supp Fig 1a,52,CCCP+Chloramphenicol,2
+Supp Fig 1a,52,Chloramphenicol,0
+Supp Fig 1a,53,Exponential phase,3
+Supp Fig 1a,53,Stationary phase,5
+Supp Fig 1a,53,Puromycin,3
+Supp Fig 1a,53,CCCP,4
+Supp Fig 1a,53,CCCP+Chloramphenicol,2
+Supp Fig 1a,53,Chloramphenicol,0
+Supp Fig 1a,54,Exponential phase,2
+Supp Fig 1a,54,Stationary phase,6
+Supp Fig 1a,54,Puromycin,2
+Supp Fig 1a,54,CCCP,3
+Supp Fig 1a,54,CCCP+Chloramphenicol,2
+Supp Fig 1a,54,Chloramphenicol,1
+Supp Fig 1a,55,Exponential phase,2
+Supp Fig 1a,55,Stationary phase,4
+Supp Fig 1a,55,Puromycin,3
+Supp Fig 1a,55,CCCP,3
+Supp Fig 1a,55,CCCP+Chloramphenicol,2
+Supp Fig 1a,55,Chloramphenicol,0
+Supp Fig 1a,56,Exponential phase,0
+Supp Fig 1a,56,Stationary phase,4
+Supp Fig 1a,56,Puromycin,3
+Supp Fig 1a,56,CCCP,4
+Supp Fig 1a,56,CCCP+Chloramphenicol,2
+Supp Fig 1a,56,Chloramphenicol,2
+Supp Fig 1a,57,Exponential phase,2
+Supp Fig 1a,57,Stationary phase,4
+Supp Fig 1a,57,Puromycin,4
+Supp Fig 1a,57,CCCP,4
+Supp Fig 1a,57,CCCP+Chloramphenicol,1
+Supp Fig 1a,57,Chloramphenicol,2
+Supp Fig 1a,58,Exponential phase,1
+Supp Fig 1a,58,Stationary phase,4
+Supp Fig 1a,58,Puromycin,5
+Supp Fig 1a,58,CCCP,4
+Supp Fig 1a,58,CCCP+Chloramphenicol,2
+Supp Fig 1a,58,Chloramphenicol,1
+Supp Fig 1a,59,Exponential phase,2
+Supp Fig 1a,59,Stationary phase,5
+Supp Fig 1a,59,Puromycin,3
+Supp Fig 1a,59,CCCP,2
+Supp Fig 1a,59,CCCP+Chloramphenicol,2
+Supp Fig 1a,59,Chloramphenicol,2
+Supp Fig 1a,60,Exponential phase,2
+Supp Fig 1a,60,Stationary phase,3
+Supp Fig 1a,60,Puromycin,4
+Supp Fig 1a,60,CCCP,3
+Supp Fig 1a,60,CCCP+Chloramphenicol,2
+Supp Fig 1a,60,Chloramphenicol,1
+Supp Fig 1a,61,Exponential phase,2
+Supp Fig 1a,61,Stationary phase,3
+Supp Fig 1a,61,Puromycin,2
+Supp Fig 1a,61,CCCP,2
+Supp Fig 1a,61,CCCP+Chloramphenicol,2
+Supp Fig 1a,61,Chloramphenicol,0
+Supp Fig 1a,62,Exponential phase,2
+Supp Fig 1a,62,Stationary phase,4
+Supp Fig 1a,62,Puromycin,5
+Supp Fig 1a,62,CCCP,3
+Supp Fig 1a,62,CCCP+Chloramphenicol,2
+Supp Fig 1a,62,Chloramphenicol,0
+Supp Fig 1a,63,Exponential phase,2
+Supp Fig 1a,63,Stationary phase,3
+Supp Fig 1a,63,Puromycin,4
+Supp Fig 1a,63,CCCP,4
+Supp Fig 1a,63,CCCP+Chloramphenicol,3
+Supp Fig 1a,63,Chloramphenicol,2
+Supp Fig 1a,64,Exponential phase,2
+Supp Fig 1a,64,Stationary phase,5
+Supp Fig 1a,64,Puromycin,2
+Supp Fig 1a,64,CCCP,3
+Supp Fig 1a,64,CCCP+Chloramphenicol,2
+Supp Fig 1a,64,Chloramphenicol,1
+Supp Fig 1a,65,Exponential phase,2
+Supp Fig 1a,65,Stationary phase,4
+Supp Fig 1a,65,Puromycin,4
+Supp Fig 1a,65,CCCP,5
+Supp Fig 1a,65,CCCP+Chloramphenicol,2
+Supp Fig 1a,65,Chloramphenicol,0
+Supp Fig 1a,66,Exponential phase,0
+Supp Fig 1a,66,Stationary phase,2
+Supp Fig 1a,66,Puromycin,5
+Supp Fig 1a,66,CCCP,3
+Supp Fig 1a,66,CCCP+Chloramphenicol,2
+Supp Fig 1a,66,Chloramphenicol,0
+Supp Fig 1a,67,Exponential phase,2
+Supp Fig 1a,67,Stationary phase,4
+Supp Fig 1a,67,Puromycin,4
+Supp Fig 1a,67,CCCP,2
+Supp Fig 1a,67,CCCP+Chloramphenicol,2
+Supp Fig 1a,67,Chloramphenicol,0
+Supp Fig 1a,68,Exponential phase,2
+Supp Fig 1a,68,Stationary phase,4
+Supp Fig 1a,68,Puromycin,1
+Supp Fig 1a,68,CCCP,4
+Supp Fig 1a,68,CCCP+Chloramphenicol,0
+Supp Fig 1a,68,Chloramphenicol,0
+Supp Fig 1a,69,Exponential phase,2
+Supp Fig 1a,69,Stationary phase,5
+Supp Fig 1a,69,Puromycin,5
+Supp Fig 1a,69,CCCP,3
+Supp Fig 1a,69,CCCP+Chloramphenicol,1
+Supp Fig 1a,69,Chloramphenicol,0
+Supp Fig 1a,70,Exponential phase,2
+Supp Fig 1a,70,Stationary phase,4
+Supp Fig 1a,70,Puromycin,4
+Supp Fig 1a,70,CCCP,4
+Supp Fig 1a,70,CCCP+Chloramphenicol,2
+Supp Fig 1a,70,Chloramphenicol,0
+Supp Fig 1a,71,Exponential phase,3
+Supp Fig 1a,71,Stationary phase,7
+Supp Fig 1a,71,Puromycin,5
+Supp Fig 1a,71,CCCP,3
+Supp Fig 1a,71,CCCP+Chloramphenicol,2
+Supp Fig 1a,71,Chloramphenicol,0
+Supp Fig 1a,72,Exponential phase,2
+Supp Fig 1a,72,Stationary phase,4
+Supp Fig 1a,72,Puromycin,3
+Supp Fig 1a,72,CCCP,3
+Supp Fig 1a,72,CCCP+Chloramphenicol,1
+Supp Fig 1a,72,Chloramphenicol,0
+Supp Fig 1a,73,Exponential phase,4
+Supp Fig 1a,73,Stationary phase,4
+Supp Fig 1a,73,Puromycin,3
+Supp Fig 1a,73,CCCP,1
+Supp Fig 1a,73,CCCP+Chloramphenicol,1
+Supp Fig 1a,73,Chloramphenicol,2
+Supp Fig 1a,74,Exponential phase,3
+Supp Fig 1a,74,Stationary phase,4
+Supp Fig 1a,74,Puromycin,4
+Supp Fig 1a,74,CCCP,3
+Supp Fig 1a,74,CCCP+Chloramphenicol,1
+Supp Fig 1a,75,Exponential phase,2
+Supp Fig 1a,75,Stationary phase,4
+Supp Fig 1a,75,Puromycin,5
+Supp Fig 1a,75,CCCP,3
+Supp Fig 1a,75,CCCP+Chloramphenicol,1
+Supp Fig 1a,76,Exponential phase,2
+Supp Fig 1a,76,Stationary phase,5
+Supp Fig 1a,76,Puromycin,4
+Supp Fig 1a,76,CCCP,3
+Supp Fig 1a,76,CCCP+Chloramphenicol,1
+Supp Fig 1a,77,Exponential phase,2
+Supp Fig 1a,77,Stationary phase,5
+Supp Fig 1a,77,Puromycin,2
+Supp Fig 1a,77,CCCP,3
+Supp Fig 1a,77,CCCP+Chloramphenicol,1
+Supp Fig 1a,78,Exponential phase,1
+Supp Fig 1a,78,Stationary phase,6
+Supp Fig 1a,78,Puromycin,4
+Supp Fig 1a,78,CCCP,4
+Supp Fig 1a,78,CCCP+Chloramphenicol,2
+Supp Fig 1a,79,Exponential phase,2
+Supp Fig 1a,79,Stationary phase,2
+Supp Fig 1a,79,Puromycin,5
+Supp Fig 1a,79,CCCP,4
+Supp Fig 1a,79,CCCP+Chloramphenicol,2
+Supp Fig 1a,80,Exponential phase,2
+Supp Fig 1a,80,Stationary phase,4
+Supp Fig 1a,80,CCCP,2
+Supp Fig 1a,80,CCCP+Chloramphenicol,2
+Supp Fig 1a,81,Exponential phase,3
+Supp Fig 1a,81,Stationary phase,4
+Supp Fig 1a,81,CCCP,4
+Supp Fig 1a,81,CCCP+Chloramphenicol,2
+Supp Fig 1a,82,Exponential phase,3
+Supp Fig 1a,82,Stationary phase,6
+Supp Fig 1a,82,CCCP,4
+Supp Fig 1a,82,CCCP+Chloramphenicol,1
+Supp Fig 1a,83,Exponential phase,2
+Supp Fig 1a,83,Stationary phase,4
+Supp Fig 1a,83,CCCP,4
+Supp Fig 1a,83,CCCP+Chloramphenicol,2
+Supp Fig 1a,84,Exponential phase,1
+Supp Fig 1a,84,Stationary phase,2
+Supp Fig 1a,84,CCCP,2
+Supp Fig 1a,84,CCCP+Chloramphenicol,2
+Supp Fig 1a,85,Exponential phase,2
+Supp Fig 1a,85,Stationary phase,5
+Supp Fig 1a,85,CCCP,4
+Supp Fig 1a,85,CCCP+Chloramphenicol,2
+Supp Fig 1a,86,Exponential phase,4
+Supp Fig 1a,86,Stationary phase,4
+Supp Fig 1a,86,CCCP,3
+Supp Fig 1a,86,CCCP+Chloramphenicol,3
+Supp Fig 1a,87,Exponential phase,3
+Supp Fig 1a,87,Stationary phase,5
+Supp Fig 1a,87,CCCP,4
+Supp Fig 1a,87,CCCP+Chloramphenicol,2
+Supp Fig 1a,88,Exponential phase,2
+Supp Fig 1a,88,Stationary phase,3
+Supp Fig 1a,88,CCCP,5
+Supp Fig 1a,88,CCCP+Chloramphenicol,2
+Supp Fig 1a,89,Exponential phase,1
+Supp Fig 1a,89,Stationary phase,7
+Supp Fig 1a,89,CCCP,5
+Supp Fig 1a,89,CCCP+Chloramphenicol,1
+Supp Fig 1a,90,Exponential phase,2
+Supp Fig 1a,90,Stationary phase,4
+Supp Fig 1a,90,CCCP,3
+Supp Fig 1a,90,CCCP+Chloramphenicol,2
+Supp Fig 1a,91,Exponential phase,1
+Supp Fig 1a,91,Stationary phase,4
+Supp Fig 1a,91,CCCP,3
+Supp Fig 1a,91,CCCP+Chloramphenicol,1
+Supp Fig 1a,92,Exponential phase,2
+Supp Fig 1a,92,Stationary phase,3
+Supp Fig 1a,92,CCCP,4
+Supp Fig 1a,92,CCCP+Chloramphenicol,2
+Supp Fig 1a,93,Exponential phase,2
+Supp Fig 1a,93,Stationary phase,3
+Supp Fig 1a,93,CCCP,2
+Supp Fig 1a,93,CCCP+Chloramphenicol,2
+Supp Fig 1a,94,Exponential phase,2
+Supp Fig 1a,94,Stationary phase,3
+Supp Fig 1a,94,CCCP,2
+Supp Fig 1a,95,Exponential phase,3
+Supp Fig 1a,95,Stationary phase,4
+Supp Fig 1a,95,CCCP,3
+Supp Fig 1a,96,Exponential phase,1
+Supp Fig 1a,96,Stationary phase,3
+Supp Fig 1a,96,CCCP,4
+Supp Fig 1a,97,Exponential phase,1
+Supp Fig 1a,97,Stationary phase,7
+Supp Fig 1a,97,CCCP,3
+Supp Fig 1a,98,Exponential phase,1
+Supp Fig 1a,98,Stationary phase,2
+Supp Fig 1a,98,CCCP,4
+Supp Fig 1a,99,Exponential phase,1
+Supp Fig 1a,99,Stationary phase,3
+Supp Fig 1a,99,CCCP,1
+Supp Fig 1a,100,Exponential phase,2
+Supp Fig 1a,100,Stationary phase,4
+Supp Fig 1a,100,CCCP,2
+Supp Fig 1a,101,Exponential phase,1
+Supp Fig 1a,101,Stationary phase,5
+Supp Fig 1a,101,CCCP,3
+Supp Fig 1a,102,Exponential phase,3
+Supp Fig 1a,102,Stationary phase,4
+Supp Fig 1a,102,CCCP,4
+Supp Fig 1a,103,Exponential phase,2
+Supp Fig 1a,103,Stationary phase,5
+Supp Fig 1a,103,CCCP,3
+Supp Fig 1a,104,Exponential phase,2
+Supp Fig 1a,104,Stationary phase,3
+Supp Fig 1a,104,CCCP,3
+Supp Fig 1a,105,Exponential phase,2
+Supp Fig 1a,105,Stationary phase,4
+Supp Fig 1a,105,CCCP,3
+Supp Fig 1a,106,Exponential phase,2
+Supp Fig 1a,106,Stationary phase,7
+Supp Fig 1a,106,CCCP,2
+Supp Fig 1a,107,Exponential phase,3
+Supp Fig 1a,107,Stationary phase,3
+Supp Fig 1a,107,CCCP,4
+Supp Fig 1a,108,Exponential phase,2
+Supp Fig 1a,108,Stationary phase,5
+Supp Fig 1a,108,CCCP,3
+Supp Fig 1a,109,Exponential phase,3
+Supp Fig 1a,109,Stationary phase,5
+Supp Fig 1a,109,CCCP,4
+Supp Fig 1a,110,Exponential phase,2
+Supp Fig 1a,110,Stationary phase,2
+Supp Fig 1a,110,CCCP,3
+Supp Fig 1a,111,Exponential phase,2
+Supp Fig 1a,111,CCCP,4
+Supp Fig 1a,112,Exponential phase,2
+Supp Fig 1a,112,CCCP,3
+Supp Fig 1a,113,Exponential phase,2
+Supp Fig 1a,113,CCCP,3
+Supp Fig 1a,114,Exponential phase,1
+Supp Fig 1a,114,CCCP,3
+Supp Fig 1a,115,Exponential phase,3
+Supp Fig 1a,115,CCCP,2
+Supp Fig 1a,116,Exponential phase,2
+Supp Fig 1a,116,CCCP,3
+Supp Fig 1a,117,Exponential phase,3
+Supp Fig 1a,117,CCCP,5
+Supp Fig 1a,118,Exponential phase,0
+Supp Fig 1a,119,Exponential phase,1
+Supp Fig 1a,120,Exponential phase,2
+Supp Fig 1a,121,Exponential phase,4
+Supp Fig 1a,122,Exponential phase,3
+Supp Fig 1a,123,Exponential phase,2
+Supp Fig 1a,124,Exponential phase,1
+Supp Fig 1a,125,Exponential phase,3
+Supp Fig 1a,126,Exponential phase,2
+Supp Fig 1a,127,Exponential phase,3
+Supp Fig 1a,128,Exponential phase,2
+Supp Fig 1a,129,Exponential phase,2
+Supp Fig 1a,130,Exponential phase,5
+Supp Fig 1a,131,Exponential phase,2
+Supp Fig 1a,132,Exponential phase,2
+Supp Fig 2,2,Exponential phase,1
+Supp Fig 2,2,Stationary phase,4
+Supp Fig 2,2,Puromycin,3
+Supp Fig 2,2,CCCP,3
+Supp Fig 2,2,CCCP+Chloramphenicol,2
+Supp Fig 2,2,Chloramphenicol,1
+Supp Fig 2,2,t test (p values),exp-stat
+Supp Fig 2,2,(col U),2.8728461108692186e-35
+Supp Fig 2,3,Exponential phase,1
+Supp Fig 2,3,Stationary phase,4
+Supp Fig 2,3,Puromycin,5
+Supp Fig 2,3,CCCP,3
+Supp Fig 2,3,CCCP+Chloramphenicol,1
+Supp Fig 2,3,Chloramphenicol,1
+Supp Fig 2,3,t test (p values),exp-puro
+Supp Fig 2,3,(col U),1.3824031234493845e-14
+Supp Fig 2,4,Exponential phase,2
+Supp Fig 2,4,Stationary phase,6
+Supp Fig 2,4,Puromycin,4
+Supp Fig 2,4,CCCP,2
+Supp Fig 2,4,CCCP+Chloramphenicol,2
+Supp Fig 2,4,Chloramphenicol,0
+Supp Fig 2,4,t test (p values),exp-cccp
+Supp Fig 2,4,(col U),1.9990030847451027e-20
+Supp Fig 2,5,Exponential phase,3
+Supp Fig 2,5,Stationary phase,4
+Supp Fig 2,5,Puromycin,2
+Supp Fig 2,5,CCCP,2
+Supp Fig 2,5,CCCP+Chloramphenicol,1
+Supp Fig 2,5,Chloramphenicol,0
+Supp Fig 2,5,t test (p values),exp-cccp+chlor
+Supp Fig 2,5,(col U),0.00019884068527917757
+Supp Fig 2,5,(col V),0.0007247362207742713
+Supp Fig 2,6,Exponential phase,2
+Supp Fig 2,6,Stationary phase,5
+Supp Fig 2,6,Puromycin,4
+Supp Fig 2,6,CCCP,3
+Supp Fig 2,6,CCCP+Chloramphenicol,1
+Supp Fig 2,6,Chloramphenicol,0
+Supp Fig 2,6,t test (p values),exp-chlor
+Supp Fig 2,6,(col U),4.631498270849566e-27
+Supp Fig 2,7,Exponential phase,2
+Supp Fig 2,7,Stationary phase,5
+Supp Fig 2,7,Puromycin,3
+Supp Fig 2,7,CCCP,3
+Supp Fig 2,7,CCCP+Chloramphenicol,1
+Supp Fig 2,7,Chloramphenicol,1
+Supp Fig 2,7,t test (p values), stat-puro
+Supp Fig 2,7,(col U),9.70169519293867e-07
+Supp Fig 2,8,Exponential phase,4
+Supp Fig 2,8,Stationary phase,6
+Supp Fig 2,8,Puromycin,4
+Supp Fig 2,8,CCCP,3
+Supp Fig 2,8,CCCP+Chloramphenicol,2
+Supp Fig 2,8,Chloramphenicol,1
+Supp Fig 2,8,t test (p values),stat-cccp
+Supp Fig 2,8,(col U),6.41002706795825e-11
+Supp Fig 2,9,Exponential phase,3
+Supp Fig 2,9,Stationary phase,5
+Supp Fig 2,9,Puromycin,4
+Supp Fig 2,9,CCCP,3
+Supp Fig 2,9,CCCP+Chloramphenicol,1
+Supp Fig 2,9,Chloramphenicol,1
+Supp Fig 2,9,t test (p values),stat-cccp+chlor
+Supp Fig 2,9,(col U),5.831621429183119e-43
+Supp Fig 2,10,Exponential phase,2
+Supp Fig 2,10,Stationary phase,3
+Supp Fig 2,10,Puromycin,2
+Supp Fig 2,10,CCCP,5
+Supp Fig 2,10,CCCP+Chloramphenicol,2
+Supp Fig 2,10,Chloramphenicol,1
+Supp Fig 2,10,t test (p values),stat-chlor
+Supp Fig 2,11,Exponential phase,1
+Supp Fig 2,11,Stationary phase,3
+Supp Fig 2,11,Puromycin,4
+Supp Fig 2,11,CCCP,3
+Supp Fig 2,11,CCCP+Chloramphenicol,4
+Supp Fig 2,11,Chloramphenicol,0
+Supp Fig 2,12,Exponential phase,2
+Supp Fig 2,12,Stationary phase,6
+Supp Fig 2,12,Puromycin,2
+Supp Fig 2,12,CCCP,4
+Supp Fig 2,12,CCCP+Chloramphenicol,2
+Supp Fig 2,12,Chloramphenicol,1
+Supp Fig 2,13,Exponential phase,3
+Supp Fig 2,13,Stationary phase,4
+Supp Fig 2,13,Puromycin,2
+Supp Fig 2,13,CCCP,3
+Supp Fig 2,13,CCCP+Chloramphenicol,1
+Supp Fig 2,13,Chloramphenicol,0
+Supp Fig 2,14,Exponential phase,2
+Supp Fig 2,14,Stationary phase,3
+Supp Fig 2,14,Puromycin,2
+Supp Fig 2,14,CCCP,4
+Supp Fig 2,14,CCCP+Chloramphenicol,1
+Supp Fig 2,14,Chloramphenicol,1
+Supp Fig 2,15,Exponential phase,3
+Supp Fig 2,15,Stationary phase,4
+Supp Fig 2,15,Puromycin,3
+Supp Fig 2,15,CCCP,2
+Supp Fig 2,15,CCCP+Chloramphenicol,2
+Supp Fig 2,15,Chloramphenicol,0
+Supp Fig 2,16,Exponential phase,2
+Supp Fig 2,16,Stationary phase,6
+Supp Fig 2,16,Puromycin,4
+Supp Fig 2,16,CCCP,3
+Supp Fig 2,16,CCCP+Chloramphenicol,1
+Supp Fig 2,16,Chloramphenicol,1
+Supp Fig 2,17,Exponential phase,3
+Supp Fig 2,17,Stationary phase,3
+Supp Fig 2,17,Puromycin,2
+Supp Fig 2,17,CCCP,4
+Supp Fig 2,17,CCCP+Chloramphenicol,1
+Supp Fig 2,17,Chloramphenicol,1
+Supp Fig 2,18,Exponential phase,4
+Supp Fig 2,18,Stationary phase,3
+Supp Fig 2,18,Puromycin,4
+Supp Fig 2,18,CCCP,3
+Supp Fig 2,18,CCCP+Chloramphenicol,2
+Supp Fig 2,18,Chloramphenicol,1
+Supp Fig 2,19,Exponential phase,2
+Supp Fig 2,19,Stationary phase,4
+Supp Fig 2,19,Puromycin,4
+Supp Fig 2,19,CCCP,4
+Supp Fig 2,19,CCCP+Chloramphenicol,1
+Supp Fig 2,19,Chloramphenicol,0
+Supp Fig 2,20,Exponential phase,2
+Supp Fig 2,20,Stationary phase,3
+Supp Fig 2,20,Puromycin,3
+Supp Fig 2,20,CCCP,4
+Supp Fig 2,20,CCCP+Chloramphenicol,2
+Supp Fig 2,20,Chloramphenicol,1
+Supp Fig 2,21,Exponential phase,2
+Supp Fig 2,21,Stationary phase,3
+Supp Fig 2,21,Puromycin,4
+Supp Fig 2,21,CCCP,4
+Supp Fig 2,21,CCCP+Chloramphenicol,2
+Supp Fig 2,21,Chloramphenicol,1
+Supp Fig 2,22,Exponential phase,2
+Supp Fig 2,22,Stationary phase,3
+Supp Fig 2,22,Puromycin,5
+Supp Fig 2,22,CCCP,4
+Supp Fig 2,22,CCCP+Chloramphenicol,1
+Supp Fig 2,22,Chloramphenicol,1
+Supp Fig 2,23,Exponential phase,1
+Supp Fig 2,23,Stationary phase,4
+Supp Fig 2,23,Puromycin,3
+Supp Fig 2,23,CCCP,4
+Supp Fig 2,23,CCCP+Chloramphenicol,1
+Supp Fig 2,23,Chloramphenicol,1
+Supp Fig 2,24,Exponential phase,0
+Supp Fig 2,24,Stationary phase,4
+Supp Fig 2,24,Puromycin,3
+Supp Fig 2,24,CCCP,4
+Supp Fig 2,24,CCCP+Chloramphenicol,0
+Supp Fig 2,24,Chloramphenicol,1
+Supp Fig 2,25,Exponential phase,1
+Supp Fig 2,25,Stationary phase,4
+Supp Fig 2,25,Puromycin,1
+Supp Fig 2,25,CCCP,4
+Supp Fig 2,25,CCCP+Chloramphenicol,3
+Supp Fig 2,25,Chloramphenicol,1
+Supp Fig 2,26,Exponential phase,2
+Supp Fig 2,26,Stationary phase,2
+Supp Fig 2,26,Puromycin,3
+Supp Fig 2,26,CCCP,4
+Supp Fig 2,26,CCCP+Chloramphenicol,2
+Supp Fig 2,26,Chloramphenicol,0
+Supp Fig 2,27,Exponential phase,3
+Supp Fig 2,27,Stationary phase,6
+Supp Fig 2,27,Puromycin,3
+Supp Fig 2,27,CCCP,3
+Supp Fig 2,27,CCCP+Chloramphenicol,2
+Supp Fig 2,27,Chloramphenicol,0
+Supp Fig 2,28,Exponential phase,2
+Supp Fig 2,28,Stationary phase,3
+Supp Fig 2,28,Puromycin,4
+Supp Fig 2,28,CCCP,3
+Supp Fig 2,28,CCCP+Chloramphenicol,2
+Supp Fig 2,28,Chloramphenicol,0
+Supp Fig 2,29,Exponential phase,3
+Supp Fig 2,29,Stationary phase,5
+Supp Fig 2,29,Puromycin,3
+Supp Fig 2,29,CCCP,3
+Supp Fig 2,29,CCCP+Chloramphenicol,2
+Supp Fig 2,29,Chloramphenicol,0
+Supp Fig 2,30,Exponential phase,2
+Supp Fig 2,30,Stationary phase,3
+Supp Fig 2,30,Puromycin,4
+Supp Fig 2,30,CCCP,4
+Supp Fig 2,30,CCCP+Chloramphenicol,2
+Supp Fig 2,30,Chloramphenicol,1
+Supp Fig 2,31,Exponential phase,2
+Supp Fig 2,31,Stationary phase,5
+Supp Fig 2,31,Puromycin,5
+Supp Fig 2,31,CCCP,1
+Supp Fig 2,31,CCCP+Chloramphenicol,2
+Supp Fig 2,31,Chloramphenicol,1
+Supp Fig 2,32,Exponential phase,2
+Supp Fig 2,32,Stationary phase,6
+Supp Fig 2,32,Puromycin,3
+Supp Fig 2,32,CCCP,2
+Supp Fig 2,32,CCCP+Chloramphenicol,3
+Supp Fig 2,32,Chloramphenicol,0
+Supp Fig 2,33,Exponential phase,2
+Supp Fig 2,33,Stationary phase,3
+Supp Fig 2,33,Puromycin,3
+Supp Fig 2,33,CCCP,2
+Supp Fig 2,33,CCCP+Chloramphenicol,1
+Supp Fig 2,33,Chloramphenicol,0
+Supp Fig 2,34,Exponential phase,3
+Supp Fig 2,34,Stationary phase,2
+Supp Fig 2,34,Puromycin,2
+Supp Fig 2,34,CCCP,3
+Supp Fig 2,34,CCCP+Chloramphenicol,1
+Supp Fig 2,34,Chloramphenicol,0
+Supp Fig 2,35,Exponential phase,3
+Supp Fig 2,35,Stationary phase,5
+Supp Fig 2,35,Puromycin,3
+Supp Fig 2,35,CCCP,1
+Supp Fig 2,35,CCCP+Chloramphenicol,1
+Supp Fig 2,35,Chloramphenicol,0
+Supp Fig 2,36,Exponential phase,1
+Supp Fig 2,36,Stationary phase,7
+Supp Fig 2,36,Puromycin,5
+Supp Fig 2,36,CCCP,4
+Supp Fig 2,36,CCCP+Chloramphenicol,3
+Supp Fig 2,36,Chloramphenicol,1
+Supp Fig 2,37,Exponential phase,4
+Supp Fig 2,37,Stationary phase,5
+Supp Fig 2,37,Puromycin,1
+Supp Fig 2,37,CCCP,4
+Supp Fig 2,37,CCCP+Chloramphenicol,2
+Supp Fig 2,37,Chloramphenicol,0
+Supp Fig 2,38,Exponential phase,1
+Supp Fig 2,38,Stationary phase,5
+Supp Fig 2,38,Puromycin,3
+Supp Fig 2,38,CCCP,5
+Supp Fig 2,38,CCCP+Chloramphenicol,1
+Supp Fig 2,38,Chloramphenicol,2
+Supp Fig 2,39,Exponential phase,2
+Supp Fig 2,39,Stationary phase,5
+Supp Fig 2,39,Puromycin,3
+Supp Fig 2,39,CCCP,4
+Supp Fig 2,39,CCCP+Chloramphenicol,2
+Supp Fig 2,39,Chloramphenicol,1
+Supp Fig 2,40,Exponential phase,2
+Supp Fig 2,40,Stationary phase,5
+Supp Fig 2,40,Puromycin,4
+Supp Fig 2,40,CCCP,4
+Supp Fig 2,40,CCCP+Chloramphenicol,2
+Supp Fig 2,40,Chloramphenicol,1
+Supp Fig 2,41,Exponential phase,1
+Supp Fig 2,41,Stationary phase,3
+Supp Fig 2,41,Puromycin,4
+Supp Fig 2,41,CCCP,5
+Supp Fig 2,41,CCCP+Chloramphenicol,1
+Supp Fig 2,41,Chloramphenicol,0
+Supp Fig 2,42,Exponential phase,2
+Supp Fig 2,42,Stationary phase,4
+Supp Fig 2,42,Puromycin,4
+Supp Fig 2,42,CCCP,3
+Supp Fig 2,42,CCCP+Chloramphenicol,1
+Supp Fig 2,42,Chloramphenicol,1
+Supp Fig 2,43,Exponential phase,1
+Supp Fig 2,43,Stationary phase,5
+Supp Fig 2,43,Puromycin,3
+Supp Fig 2,43,CCCP,2
+Supp Fig 2,43,CCCP+Chloramphenicol,1
+Supp Fig 2,43,Chloramphenicol,0
+Supp Fig 2,44,Exponential phase,2
+Supp Fig 2,44,Stationary phase,4
+Supp Fig 2,44,Puromycin,4
+Supp Fig 2,44,CCCP,3
+Supp Fig 2,44,CCCP+Chloramphenicol,1
+Supp Fig 2,44,Chloramphenicol,1
+Supp Fig 2,45,Exponential phase,2
+Supp Fig 2,45,Stationary phase,6
+Supp Fig 2,45,Puromycin,5
+Supp Fig 2,45,CCCP,2
+Supp Fig 2,45,CCCP+Chloramphenicol,2
+Supp Fig 2,45,Chloramphenicol,2
+Supp Fig 2,46,Exponential phase,3
+Supp Fig 2,46,Stationary phase,4
+Supp Fig 2,46,Puromycin,1
+Supp Fig 2,46,CCCP,3
+Supp Fig 2,46,CCCP+Chloramphenicol,1
+Supp Fig 2,46,Chloramphenicol,2
+Supp Fig 2,47,Exponential phase,2
+Supp Fig 2,47,Stationary phase,5
+Supp Fig 2,47,Puromycin,4
+Supp Fig 2,47,CCCP,2
+Supp Fig 2,47,CCCP+Chloramphenicol,3
+Supp Fig 2,47,Chloramphenicol,0
+Supp Fig 2,48,Exponential phase,2
+Supp Fig 2,48,Stationary phase,5
+Supp Fig 2,48,Puromycin,3
+Supp Fig 2,48,CCCP,4
+Supp Fig 2,48,CCCP+Chloramphenicol,2
+Supp Fig 2,48,Chloramphenicol,0
+Supp Fig 2,49,Exponential phase,2
+Supp Fig 2,49,Stationary phase,4
+Supp Fig 2,49,Puromycin,3
+Supp Fig 2,49,CCCP,4
+Supp Fig 2,49,CCCP+Chloramphenicol,0
+Supp Fig 2,49,Chloramphenicol,1
+Supp Fig 2,50,Exponential phase,2
+Supp Fig 2,50,Stationary phase,6
+Supp Fig 2,50,Puromycin,1
+Supp Fig 2,50,CCCP,3
+Supp Fig 2,50,CCCP+Chloramphenicol,3
+Supp Fig 2,50,Chloramphenicol,2
+Supp Fig 2,51,Exponential phase,2
+Supp Fig 2,51,Stationary phase,5
+Supp Fig 2,51,Puromycin,2
+Supp Fig 2,51,CCCP,3
+Supp Fig 2,51,CCCP+Chloramphenicol,2
+Supp Fig 2,51,Chloramphenicol,0
+Supp Fig 2,52,Exponential phase,3
+Supp Fig 2,52,Stationary phase,3
+Supp Fig 2,52,Puromycin,5
+Supp Fig 2,52,CCCP,3
+Supp Fig 2,52,CCCP+Chloramphenicol,2
+Supp Fig 2,52,Chloramphenicol,0
+Supp Fig 2,53,Exponential phase,3
+Supp Fig 2,53,Stationary phase,5
+Supp Fig 2,53,Puromycin,3
+Supp Fig 2,53,CCCP,4
+Supp Fig 2,53,CCCP+Chloramphenicol,2
+Supp Fig 2,53,Chloramphenicol,0
+Supp Fig 2,54,Exponential phase,2
+Supp Fig 2,54,Stationary phase,6
+Supp Fig 2,54,Puromycin,2
+Supp Fig 2,54,CCCP,3
+Supp Fig 2,54,CCCP+Chloramphenicol,2
+Supp Fig 2,54,Chloramphenicol,1
+Supp Fig 2,55,Exponential phase,2
+Supp Fig 2,55,Stationary phase,4
+Supp Fig 2,55,Puromycin,3
+Supp Fig 2,55,CCCP,3
+Supp Fig 2,55,CCCP+Chloramphenicol,2
+Supp Fig 2,55,Chloramphenicol,0
+Supp Fig 2,56,Exponential phase,0
+Supp Fig 2,56,Stationary phase,4
+Supp Fig 2,56,Puromycin,3
+Supp Fig 2,56,CCCP,4
+Supp Fig 2,56,CCCP+Chloramphenicol,2
+Supp Fig 2,56,Chloramphenicol,2
+Supp Fig 2,57,Exponential phase,2
+Supp Fig 2,57,Stationary phase,4
+Supp Fig 2,57,Puromycin,4
+Supp Fig 2,57,CCCP,4
+Supp Fig 2,57,CCCP+Chloramphenicol,1
+Supp Fig 2,57,Chloramphenicol,2
+Supp Fig 2,58,Exponential phase,1
+Supp Fig 2,58,Stationary phase,4
+Supp Fig 2,58,Puromycin,5
+Supp Fig 2,58,CCCP,4
+Supp Fig 2,58,CCCP+Chloramphenicol,2
+Supp Fig 2,58,Chloramphenicol,1
+Supp Fig 2,59,Exponential phase,2
+Supp Fig 2,59,Stationary phase,5
+Supp Fig 2,59,Puromycin,3
+Supp Fig 2,59,CCCP,2
+Supp Fig 2,59,CCCP+Chloramphenicol,2
+Supp Fig 2,59,Chloramphenicol,2
+Supp Fig 2,60,Exponential phase,2
+Supp Fig 2,60,Stationary phase,3
+Supp Fig 2,60,Puromycin,4
+Supp Fig 2,60,CCCP,3
+Supp Fig 2,60,CCCP+Chloramphenicol,2
+Supp Fig 2,60,Chloramphenicol,1
+Supp Fig 2,61,Exponential phase,2
+Supp Fig 2,61,Stationary phase,3
+Supp Fig 2,61,Puromycin,2
+Supp Fig 2,61,CCCP,2
+Supp Fig 2,61,CCCP+Chloramphenicol,2
+Supp Fig 2,61,Chloramphenicol,0
+Supp Fig 2,62,Exponential phase,2
+Supp Fig 2,62,Stationary phase,4
+Supp Fig 2,62,Puromycin,5
+Supp Fig 2,62,CCCP,3
+Supp Fig 2,62,CCCP+Chloramphenicol,2
+Supp Fig 2,62,Chloramphenicol,0
+Supp Fig 2,63,Exponential phase,2
+Supp Fig 2,63,Stationary phase,3
+Supp Fig 2,63,Puromycin,4
+Supp Fig 2,63,CCCP,4
+Supp Fig 2,63,CCCP+Chloramphenicol,3
+Supp Fig 2,63,Chloramphenicol,2
+Supp Fig 2,64,Exponential phase,2
+Supp Fig 2,64,Stationary phase,5
+Supp Fig 2,64,Puromycin,2
+Supp Fig 2,64,CCCP,3
+Supp Fig 2,64,CCCP+Chloramphenicol,2
+Supp Fig 2,64,Chloramphenicol,1
+Supp Fig 2,65,Exponential phase,2
+Supp Fig 2,65,Stationary phase,4
+Supp Fig 2,65,Puromycin,4
+Supp Fig 2,65,CCCP,5
+Supp Fig 2,65,CCCP+Chloramphenicol,2
+Supp Fig 2,65,Chloramphenicol,0
+Supp Fig 2,66,Exponential phase,0
+Supp Fig 2,66,Stationary phase,2
+Supp Fig 2,66,Puromycin,5
+Supp Fig 2,66,CCCP,3
+Supp Fig 2,66,CCCP+Chloramphenicol,2
+Supp Fig 2,66,Chloramphenicol,0
+Supp Fig 2,67,Exponential phase,2
+Supp Fig 2,67,Stationary phase,4
+Supp Fig 2,67,Puromycin,4
+Supp Fig 2,67,CCCP,2
+Supp Fig 2,67,CCCP+Chloramphenicol,2
+Supp Fig 2,67,Chloramphenicol,0
+Supp Fig 2,68,Exponential phase,2
+Supp Fig 2,68,Stationary phase,4
+Supp Fig 2,68,Puromycin,1
+Supp Fig 2,68,CCCP,4
+Supp Fig 2,68,CCCP+Chloramphenicol,0
+Supp Fig 2,68,Chloramphenicol,0
+Supp Fig 2,69,Exponential phase,2
+Supp Fig 2,69,Stationary phase,5
+Supp Fig 2,69,Puromycin,5
+Supp Fig 2,69,CCCP,3
+Supp Fig 2,69,CCCP+Chloramphenicol,1
+Supp Fig 2,69,Chloramphenicol,0
+Supp Fig 2,70,Exponential phase,2
+Supp Fig 2,70,Stationary phase,4
+Supp Fig 2,70,Puromycin,4
+Supp Fig 2,70,CCCP,4
+Supp Fig 2,70,CCCP+Chloramphenicol,2
+Supp Fig 2,70,Chloramphenicol,0
+Supp Fig 2,71,Exponential phase,3
+Supp Fig 2,71,Stationary phase,7
+Supp Fig 2,71,Puromycin,5
+Supp Fig 2,71,CCCP,3
+Supp Fig 2,71,CCCP+Chloramphenicol,2
+Supp Fig 2,71,Chloramphenicol,0
+Supp Fig 2,72,Exponential phase,2
+Supp Fig 2,72,Stationary phase,4
+Supp Fig 2,72,Puromycin,3
+Supp Fig 2,72,CCCP,3
+Supp Fig 2,72,CCCP+Chloramphenicol,1
+Supp Fig 2,72,Chloramphenicol,0
+Supp Fig 2,73,Exponential phase,4
+Supp Fig 2,73,Stationary phase,4
+Supp Fig 2,73,Puromycin,3
+Supp Fig 2,73,CCCP,1
+Supp Fig 2,73,CCCP+Chloramphenicol,1
+Supp Fig 2,73,Chloramphenicol,2
+Supp Fig 2,74,Exponential phase,3
+Supp Fig 2,74,Stationary phase,4
+Supp Fig 2,74,Puromycin,4
+Supp Fig 2,74,CCCP,3
+Supp Fig 2,74,CCCP+Chloramphenicol,1
+Supp Fig 2,74,Chloramphenicol,0.6527777777777778
+Supp Fig 2,75,Exponential phase,2
+Supp Fig 2,75,Stationary phase,4
+Supp Fig 2,75,Puromycin,5
+Supp Fig 2,75,CCCP,3
+Supp Fig 2,75,CCCP+Chloramphenicol,1
+Supp Fig 2,75,Chloramphenicol,0.6904049178686983
+Supp Fig 2,76,Exponential phase,2
+Supp Fig 2,76,Stationary phase,5
+Supp Fig 2,76,Puromycin,4
+Supp Fig 2,76,CCCP,3
+Supp Fig 2,76,CCCP+Chloramphenicol,1
+Supp Fig 2,77,Exponential phase,2
+Supp Fig 2,77,Stationary phase,5
+Supp Fig 2,77,Puromycin,2
+Supp Fig 2,77,CCCP,3
+Supp Fig 2,77,CCCP+Chloramphenicol,1
+Supp Fig 2,78,Exponential phase,1
+Supp Fig 2,78,Stationary phase,6
+Supp Fig 2,78,Puromycin,4
+Supp Fig 2,78,CCCP,4
+Supp Fig 2,78,CCCP+Chloramphenicol,2
+Supp Fig 2,79,Exponential phase,2
+Supp Fig 2,79,Stationary phase,2
+Supp Fig 2,79,Puromycin,5
+Supp Fig 2,79,CCCP,4
+Supp Fig 2,79,CCCP+Chloramphenicol,2
+Supp Fig 2,80,Exponential phase,2
+Supp Fig 2,80,Stationary phase,4
+Supp Fig 2,80,Puromycin,3.371794871794872
+Supp Fig 2,80,CCCP,2
+Supp Fig 2,80,CCCP+Chloramphenicol,2
+Supp Fig 2,81,Exponential phase,3
+Supp Fig 2,81,Stationary phase,4
+Supp Fig 2,81,Puromycin,1.1221428031863556
+Supp Fig 2,81,CCCP,4
+Supp Fig 2,81,CCCP+Chloramphenicol,2
+Supp Fig 2,82,Exponential phase,3
+Supp Fig 2,82,Stationary phase,6
+Supp Fig 2,82,CCCP,4
+Supp Fig 2,82,CCCP+Chloramphenicol,1
+Supp Fig 2,83,Exponential phase,2
+Supp Fig 2,83,Stationary phase,4
+Supp Fig 2,83,CCCP,4
+Supp Fig 2,83,CCCP+Chloramphenicol,2
+Supp Fig 2,84,Exponential phase,1
+Supp Fig 2,84,Stationary phase,2
+Supp Fig 2,84,CCCP,2
+Supp Fig 2,84,CCCP+Chloramphenicol,2
+Supp Fig 2,85,Exponential phase,2
+Supp Fig 2,85,Stationary phase,5
+Supp Fig 2,85,CCCP,4
+Supp Fig 2,85,CCCP+Chloramphenicol,2
+Supp Fig 2,86,Exponential phase,4
+Supp Fig 2,86,Stationary phase,4
+Supp Fig 2,86,CCCP,3
+Supp Fig 2,86,CCCP+Chloramphenicol,3
+Supp Fig 2,87,Exponential phase,3
+Supp Fig 2,87,Stationary phase,5
+Supp Fig 2,87,CCCP,4
+Supp Fig 2,87,CCCP+Chloramphenicol,2
+Supp Fig 2,88,Exponential phase,2
+Supp Fig 2,88,Stationary phase,3
+Supp Fig 2,88,CCCP,5
+Supp Fig 2,88,CCCP+Chloramphenicol,2
+Supp Fig 2,89,Exponential phase,1
+Supp Fig 2,89,Stationary phase,7
+Supp Fig 2,89,CCCP,5
+Supp Fig 2,89,CCCP+Chloramphenicol,1
+Supp Fig 2,90,Exponential phase,2
+Supp Fig 2,90,Stationary phase,4
+Supp Fig 2,90,CCCP,3
+Supp Fig 2,90,CCCP+Chloramphenicol,2
+Supp Fig 2,91,Exponential phase,1
+Supp Fig 2,91,Stationary phase,4
+Supp Fig 2,91,CCCP,3
+Supp Fig 2,91,CCCP+Chloramphenicol,1
+Supp Fig 2,92,Exponential phase,2
+Supp Fig 2,92,Stationary phase,3
+Supp Fig 2,92,CCCP,4
+Supp Fig 2,92,CCCP+Chloramphenicol,2
+Supp Fig 2,93,Exponential phase,2
+Supp Fig 2,93,Stationary phase,3
+Supp Fig 2,93,CCCP,2
+Supp Fig 2,93,CCCP+Chloramphenicol,2
+Supp Fig 2,94,Exponential phase,2
+Supp Fig 2,94,Stationary phase,3
+Supp Fig 2,94,CCCP,2
+Supp Fig 2,94,CCCP+Chloramphenicol,1.684782608695652
+Supp Fig 2,95,Exponential phase,3
+Supp Fig 2,95,Stationary phase,4
+Supp Fig 2,95,CCCP,3
+Supp Fig 2,95,CCCP+Chloramphenicol,0.7060198886545643
+Supp Fig 2,96,Exponential phase,1
+Supp Fig 2,96,Stationary phase,3
+Supp Fig 2,96,CCCP,4
+Supp Fig 2,97,Exponential phase,1
+Supp Fig 2,97,Stationary phase,7
+Supp Fig 2,97,CCCP,3
+Supp Fig 2,98,Exponential phase,1
+Supp Fig 2,98,Stationary phase,2
+Supp Fig 2,98,CCCP,4
+Supp Fig 2,99,Exponential phase,1
+Supp Fig 2,99,Stationary phase,3
+Supp Fig 2,99,CCCP,1
+Supp Fig 2,100,Exponential phase,2
+Supp Fig 2,100,Stationary phase,4
+Supp Fig 2,100,CCCP,2
+Supp Fig 2,101,Exponential phase,1
+Supp Fig 2,101,Stationary phase,5
+Supp Fig 2,101,CCCP,3
+Supp Fig 2,102,Exponential phase,3
+Supp Fig 2,102,Stationary phase,4
+Supp Fig 2,102,CCCP,4
+Supp Fig 2,103,Exponential phase,2
+Supp Fig 2,103,Stationary phase,5
+Supp Fig 2,103,CCCP,3
+Supp Fig 2,104,Exponential phase,2
+Supp Fig 2,104,Stationary phase,3
+Supp Fig 2,104,CCCP,3
+Supp Fig 2,105,Exponential phase,2
+Supp Fig 2,105,Stationary phase,4
+Supp Fig 2,105,CCCP,3
+Supp Fig 2,106,Exponential phase,2
+Supp Fig 2,106,Stationary phase,7
+Supp Fig 2,106,CCCP,2
+Supp Fig 2,107,Exponential phase,3
+Supp Fig 2,107,Stationary phase,3
+Supp Fig 2,107,CCCP,4
+Supp Fig 2,108,Exponential phase,2
+Supp Fig 2,108,Stationary phase,5
+Supp Fig 2,108,CCCP,3
+Supp Fig 2,109,Exponential phase,3
+Supp Fig 2,109,Stationary phase,5
+Supp Fig 2,109,CCCP,4
+Supp Fig 2,110,Exponential phase,2
+Supp Fig 2,110,Stationary phase,2
+Supp Fig 2,110,CCCP,3
+Supp Fig 2,111,Exponential phase,2
+Supp Fig 2,111,Stationary phase,4.229357798165138
+Supp Fig 2,111,CCCP,4
+Supp Fig 2,112,Exponential phase,2
+Supp Fig 2,112,Stationary phase,1.2163490831845762
+Supp Fig 2,112,CCCP,3
+Supp Fig 2,113,Exponential phase,2
+Supp Fig 2,113,CCCP,3
+Supp Fig 2,114,Exponential phase,1
+Supp Fig 2,114,CCCP,3
+Supp Fig 2,115,Exponential phase,3
+Supp Fig 2,115,CCCP,2
+Supp Fig 2,116,Exponential phase,2
+Supp Fig 2,116,CCCP,3
+Supp Fig 2,117,Exponential phase,3
+Supp Fig 2,117,CCCP,5
+Supp Fig 2,118,Exponential phase,0
+Supp Fig 2,118,CCCP,3.2327586206896552
+Supp Fig 2,119,Exponential phase,1
+Supp Fig 2,119,CCCP,0.9036111329919874
+Supp Fig 2,120,Exponential phase,2
+Supp Fig 2,121,Exponential phase,4
+Supp Fig 2,122,Exponential phase,3
+Supp Fig 2,123,Exponential phase,2
+Supp Fig 2,124,Exponential phase,1
+Supp Fig 2,125,Exponential phase,3
+Supp Fig 2,126,Exponential phase,2
+Supp Fig 2,127,Exponential phase,3
+Supp Fig 2,128,Exponential phase,2
+Supp Fig 2,129,Exponential phase,2
+Supp Fig 2,130,Exponential phase,5
+Supp Fig 2,131,Exponential phase,2
+Supp Fig 2,132,Exponential phase,2
+Supp Fig 2,133,Exponential phase,2.0839694656488548
+Supp Fig 2,134,Exponential phase,0.8563919336996474

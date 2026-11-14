@@ -1,0 +1,8 @@
+rngdetect screen of screen/unreproduced_input.csv (columns that replay.py does not reproduce):
+  python -m rngdetect.cli screen unreproduced_input.csv --matchers ordered,sorted --jobs 1   (CPU, rngdetect 0.1.0, main index)
+  sequences tested: 65; hits: 1; error: None; seconds: 46
+  input columns: Figure 3a/3b/Supp Fig 11 rows 22-51 (Fig 3a stationary: rows 2-51), Supp Fig 15 rows 2-51 (4 columns),
+                 first three rows of Figure 1d exponential and Figure 2b CCCP+chloramphenicol (trace blocks).
+
+  HIT tier 2: Fig3a_ctrA_Stat_rows2-51 -> numpy_legacy:normal:even seed 42, stream offset of the column's first cell 100, column cells 7-17 (0-based), 10 draws, a=0.871646464148797, b=0.11507025177998165, max residual 5.6e-16, excess bits 50.7
+  (This is the 17-of-20 match of Figure 3a 'PCC ctrA transcript Stationary Phase' that replay.py reproduces in full.)
