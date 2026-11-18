@@ -29,12 +29,38 @@ The values are in the Source data workbook. Each trace sheet has one row per tim
 
 ```python
 import numpy as np
-# Figure 2b puromycin: 109 time points x 308 foci (CCCP: seed 347, 400 x 347; Figure 1d stationary: seed 12345, 540 x 932)
-rng = np.random.default_rng(308)                       # seeded once; rows are consecutive blocks of draws
-for mean_t, sd_t in zip(printed_means, printed_sds):   # printed Mean and SD columns, to 5 decimals
-    z = rng.standard_normal(308)
-    traces_t = mean_t + sd_t * (z - z.mean()) / z.std()   # one row, Rep1..Rep308
-# PCC cells and counts: z = np.random.RandomState(42 or 123).standard_normal(...); value = a + b * z
+
+# Per-focus intensity traces (Figure 1d stationary phase, Figure 2b CCCP and puromycin).
+# One row per time point, one column per focus: n standard normals per row from one PCG64
+# generator seeded once, standardised to mean 0 and SD 1, scaled to the row's printed
+# Mean and SD (5 decimals, listed at the end of this program).
+def traces(seed, n, means, sds):
+    rng = np.random.default_rng(seed)                  # seeded once; row k uses draws k*n to (k+1)*n - 1
+    rows = []
+    for mean_t, sd_t in zip(means, sds):
+        z = rng.standard_normal(n)
+        rows.append(mean_t + sd_t * (z - z.mean()) / z.std())   # one row, Rep1..Repn
+    return np.array(rows)
+
+# Per-cell Pearson correlations (Figure 3a, 3b, Supp Fig 11): value = a + b * z,
+# z = legacy RandomState(42) standard normals; each column takes 20 draws from its start position.
+z42 = np.random.RandomState(42).standard_normal(182)
+fig3a_exponential = 0.1885120785539771 + 0.068734136210122 * z42[80:100]     # Fig 3a "PCC ctrA transcript Exponential Phase", rows 2-21
+fig3a_stationary = 0.8716464641487971 + 0.1150702517799816 * z42[100:120]    # Fig 3a "PCC ctrA transcript Stationary Phase", rows 2-21
+fig3b_exponential = 0.14776462456053405 + 0.06211578657357344 * z42[122:142] # Fig 3b "PCC spmX transcript Exponential Phase", rows 2-21
+fig3b_stationary = 0.6960209658964713 + 0.09801561338483546 * z42[142:162]   # Fig 3b "PCC spmX transcript Stationary Phase", rows 2-21
+supp11_tmrna = 0.09991858305451176 + 0.04129913728168216 * z42[162:182]      # Supp Fig 11 "PCC tmRNA", rows 2-21
+
+# Per-cell counts (Supp Fig 1a): round(a + b * z), negatives shown as 0,
+# z = legacy RandomState(123) standard normals; the four columns follow one another in the stream.
+z123 = np.random.RandomState(123).standard_normal(565)
+def counts(a, b, start, stop):
+    return np.maximum(0, np.floor(a + b * z123[start:stop] + 0.5))
+supp1a_exponential = counts(2.121, 0.907, 131, 262)    # "Exponential phase", 131 cells
+supp1a_stationary = counts(4.41, 1.25, 262, 371)       # "Stationary phase", 109 cells
+supp1a_puromycin = counts(3.39, 1.17, 371, 449)        # "Puromycin", 78 cells
+supp1a_cccp = counts(3.2, 0.85, 449, 565)              # "CCCP", 116 cells
+# first 32 of 267 lines; the full program is generate.py
 ```
 
 - **Traces.** The printed Mean and SD are inputs of the recipe and are not themselves reproduced; the traces' own mean and SD equal them (observation 1).
